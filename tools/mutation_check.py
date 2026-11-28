@@ -15,10 +15,10 @@ RULES = Path("src/tbfree/rules.py")
 MUTANTS = [
     ("bronze cut 0.20 -> 0.25", '(0.20, "bronze")', '(0.25, "bronze")'),
     ("silver cut 0.40 -> 0.45", '(0.40, "silver")', '(0.45, "silver")'),
-    ("absolute cut 44 -> 45 (both rules)", "absolute_cut: float = 44.0", "absolute_cut: float = 45.0", 2),
+    ("absolute cut 44 -> 45 (both rules)", "absolute_cut: float = 44.0", "absolute_cut: float = 45.0", 3),
     ("increase cap 1.10 -> 1.20", "e > 1.10 * baseline", "e > 1.20 * baseline"),
     ("second-largest -> largest decline", "supported = declines[1]", "supported = declines[0]"),
-    ("vectorised second-largest -> largest", "axis=1)[:, 1]", "axis=1)[:, 0]"),
+    ("vectorised second-largest -> largest", "sup_method = order[:, 1]", "sup_method = order[:, 0]"),
     ("village share > -> >=", "passing.mean() > village_share + _EPS", "passing.mean() >= village_share - _EPS"),
     ("notification <= -> <", "notif_max + _EPS)", "notif_max - _EPS)"),
     ("examination >= -> >", "exam_min - _EPS) &", "exam_min + _EPS) &"),
