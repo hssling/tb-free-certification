@@ -1,0 +1,20 @@
+# Deviations from ANALYSIS_PLAN.md (frozen 28 Nov 2026)
+
+1. 28 Nov 2026 - D5 values (the plan left the sources to be confirmed). Village sizes: lognormal fitted to Census
+   2011 totals without a download: 597,608 inhabited villages, rural population 833,748,852 (mean 1,395) and
+   33% of villages under 500 people (Census 2011 Note A-3, villages by population size, as reported on
+   censusindia.gov.in). Fitted log-mean 6.680, log-SD 1.059 (median 797). Check against other published shares:
+   1,000-1,999 model 22.3% vs about 23%; 2,000-4,999 15.1% vs about 16%; 10,000+ 0.8% vs under 1%; under 200
+   9.6% vs 13.7% (82,151 villages), so the smallest villages are slightly under-represented.
+   Gram Panchayats: 2,68,603 GPs and traditional local bodies (Local Government Directory via data.gov.in,
+   10 Mar 2025); sensitivity 2,55,335 (LGD, June 2025, as cited by IMPRI). Villages per panchayat
+   597,608 / 268,603 = 2.22 (1 + Poisson(1.22)).
+2. 28 Nov 2026 - Test "incidence 0 and exam_rate 100 -> certified with probability 1" relaxed to >= 0.99:
+   villages of a few dozen people can miss the examination threshold by chance (observed 0.992-0.998); a
+   separate test with large villages keeps the exact expectation.
+3. 28 Nov 2026 - Added a vectorised district rule (tested equal to the scalar rule) for simulation speed.
+4. 28 Nov 2026 - Survey cases needed is reported twice: with the empirical drug-data error (as planned; no case
+   target in the grid qualifies) and with drug-data error set to 0 (survey sampling only).
+5. 28 Nov 2026 - Reproduction of the 2020 awards from published point estimates does not match the reported
+   counts (46 awards versus 35; tiers differ). Reported as a finding: awards depended on unpublished claimed
+   categories and confidence limits.
