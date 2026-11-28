@@ -12,6 +12,14 @@ def test_award_order():
     (100, [79, 79, 79], "bronze"),
     (100, [80, 80, 80], "bronze"),        # exactly 20% decline reaches the tier
     (100, [81, 81, 81], "none"),
+    (100, [60, 60, 60], "silver"),        # exactly 40%
+    (100, [61, 61, 61], "bronze"),
+    (300, [120, 120, 120], "gold"),       # exactly 60%, estimates above 44
+    (100, [40, 40, 40], "tb_free"),       # 60% decline but all below 44
+    (100, [20, 20, 20], "tb_free"),       # exactly 80% (all below 44 as well)
+    (300, [60, 60, 60], "tb_free"),       # exactly 80% decline, estimates above 44
+    (300, [61, 61, 61], "gold"),
+    (100, [44, 44, 44], "silver"),        # 44 is not below 44; decline 56%
     (100, [80, 80, 10], "bronze"),        # second-largest decline decides
     (100, [50, 50, 111], "none"),         # any estimate > 1.10 x baseline
     (100, [50, 50, 110], "silver"),       # exactly 1.10 x baseline is not "more than"
