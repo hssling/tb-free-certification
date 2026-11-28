@@ -35,21 +35,32 @@ def district_award(baseline: float, estimates: Sequence[float | None], *,
     return "none"
 
 
-def district_award_vec(baseline: np.ndarray, est: np.ndarray, *, eighty_is_tb_free: bool = True,
-                       absolute_cut: float = 44.0) -> np.ndarray:
-    """Vectorised district_award: baseline (n,), est (n, 3) with NaN for missing; returns indices into AWARDS."""
+def district_parts(baseline: np.ndarray, est: np.ndarray, *, absolute_cut: float = 44.0):
+    """Components of the vectorised rule: (gate_none, all_below_cut, supported_decline, supporting_method).
+    supporting_method is the column whose estimate gives the supported (second-largest) decline."""
     b = np.asarray(baseline, float)
     e = np.asarray(est, float)
     valid = ~np.isnan(e)
     k = valid.sum(axis=1)
     over = np.where(valid, e > 1.10 * b[:, None] + _EPS, False).any(axis=1)
     below = np.where(valid, e < absolute_cut, True).all(axis=1)
-    dec = np.where(valid, (b[:, None] - e) / b[:, None], -np.inf)
-    supported = -np.sort(-dec, axis=1)[:, 1]
-    tier = sum((supported >= cut - _EPS).astype(int) for cut, _ in TIERS)
-    if not eighty_is_tb_free:
-        tier = np.minimum(tier, 3)
-    return np.where((k < 2) | over, 0, np.where(below, 4, tier))
+    order = np.argsort(np.where(valid, e, np.inf), axis=1, kind="stable")
+    sup_method = order[:, 1]
+    sup_est = np.take_along_axis(e, sup_method[:, None], axis=1)[:, 0]
+    supported = np.where(k >= 2, (b - sup_est) / b, -np.inf)
+    return (k < 2) | over, below, supported, sup_method
+
+
+def tier_index(supported: np.ndarray, *, eighty_is_tb_free: bool = True) -> np.ndarray:
+    tier = sum((np.asarray(supported) >= cut - _EPS).astype(int) for cut, _ in TIERS)
+    return np.minimum(tier, 3) if not eighty_is_tb_free else tier
+
+
+def district_award_vec(baseline: np.ndarray, est: np.ndarray, *, eighty_is_tb_free: bool = True,
+                       absolute_cut: float = 44.0) -> np.ndarray:
+    """Vectorised district_award: baseline (n,), est (n, 3) with NaN for missing; returns indices into AWARDS."""
+    gate_none, below, supported, _ = district_parts(baseline, est, absolute_cut=absolute_cut)
+    return np.where(gate_none, 0, np.where(below, 4, tier_index(supported, eighty_is_tb_free=eighty_is_tb_free)))
 
 
 def panchayat_certified(pops: np.ndarray, exams: np.ndarray, notifs: np.ndarray, *,

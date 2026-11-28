@@ -8,6 +8,7 @@ from .rules import AWARDS, district_award_vec
 
 M_GRID = (30, 50, 75, 100, 150, 200, 300)
 D_GRID = tuple(round(0.05 * i, 2) for i in range(19))  # 0.00 to 0.90
+REF_DESIGN = (30, 2.0, 0.8)  # (m, deff, q) at which the empirical sigmas are calibrated (2020 design)
 
 
 def sampling_log_var(m: int, deff: float, q: float) -> dict[str, float]:
@@ -16,10 +17,13 @@ def sampling_log_var(m: int, deff: float, q: float) -> dict[str, float]:
 
 
 def draw_estimates(true_decline: float, *, baselines: np.ndarray, sigmas: dict, base_sigma: float, m: int,
-                   deff: float, q: float, n_rep: int, rng: np.random.Generator) -> tuple[np.ndarray, np.ndarray]:
-    """Return (modelled baseline (n,), estimates (n, 3) in order indirect, direct, drug)."""
-    samp = sampling_log_var(m, deff, q)
-    extra = {k: np.sqrt(max(0.0, sigmas[k] ** 2 - samp[k])) for k in ("indirect", "direct")}
+                   deff: float, q: float, n_rep: int, rng: np.random.Generator,
+                   ref: tuple[int, float, float] = REF_DESIGN) -> tuple[np.ndarray, np.ndarray]:
+    """Return (modelled baseline (n,), estimates (n, 3) in order indirect, direct, drug).
+    Non-sampling (extra) error is calibrated once at the reference design so that total error equals the
+    empirical sigma there; sampling error then varies with m, deff and q."""
+    samp_ref = sampling_log_var(*ref)
+    extra = {k: np.sqrt(max(0.0, sigmas[k] ** 2 - samp_ref[k])) for k in ("indirect", "direct")}
     b = rng.choice(np.asarray(baselines, float), n_rep)
     inc = b * (1 - true_decline)
     k = m / deff

@@ -18,3 +18,11 @@
 5. 28 Nov 2026 - Reproduction of the 2020 awards from published point estimates does not match the reported
    counts (46 awards versus 35; tiers differ). Reported as a finding: awards depended on unpublished claimed
    categories and confidence limits.
+6. 28 Nov 2026 - Independent review fixes. (a) The plan's wording "extra error added so that each method's total
+   log-SD equals the empirical sigma" was applied at every survey size, deff and q, which made those comparisons
+   uninformative by construction. Extra (non-sampling) error is now calibrated once at the 2020 design
+   (m = 30, deff 2, q 0.8) and held fixed; sampling error varies. (b) The lower-bound rule now shifts only the
+   supported decline (10th percentile = 1 - (e_sup/b) x exp(1.2816 x sqrt(sigma_sup^2 + base_sigma^2))); the
+   increase and below-44 gates use point estimates. (c) Survey cases needed is reported as text: "> 300" when no
+   grid value qualifies, "<= 30" at the grid floor; the drug-error-free variant is labelled "drug_exact".
+   Primary outcomes P1-P3 use the 2020 design and are unchanged.

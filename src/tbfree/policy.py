@@ -5,7 +5,7 @@ import math
 
 import numpy as np
 
-from .rules import AWARDS, district_award_vec
+from .rules import AWARDS, district_award_vec, district_parts, tier_index
 from .sim_district import draw_estimates
 
 Z10 = 1.2815515655446004  # standard normal 90th percentile
@@ -16,13 +16,21 @@ def cv_target_cases(*, deff: float, cv: float = 0.10) -> int:
     return int(math.ceil(deff / cv ** 2 - 1e-9))
 
 
+def lower_bound_awards(b_hat, est, sigmas, base_sigma) -> np.ndarray:
+    """Tier from the 10th percentile of the supported decline; the increase and below-44 gates stay on point
+    estimates. Percentile = 1 - (e_sup / b) * exp(z10 * sqrt(sigma_sup^2 + base_sigma^2)), where e_sup is the
+    estimate giving the supported decline and sigma_sup its method's error SD."""
+    gate_none, below, supported, sup_method = district_parts(b_hat, est)
+    s = np.array([math.sqrt(sigmas[m] ** 2 + base_sigma ** 2) for m in ("indirect", "direct", "drug")])
+    lower = 1 - (1 - supported) * np.exp(Z10 * s[sup_method])
+    return np.where(gate_none, 0, np.where(below, 4, tier_index(lower)))
+
+
 def _awards(rule: str, b_hat, est, sigmas, base_sigma):
     if rule == "published":
         return district_award_vec(b_hat, est)
     if rule == "lower_bound":
-        # 10th percentile of each decline = decline computed from the 90th percentile of incidence
-        s = np.array([math.sqrt(sigmas[m] ** 2 + base_sigma ** 2) for m in ("indirect", "direct", "drug")])
-        return district_award_vec(b_hat, est * np.exp(Z10 * s))
+        return lower_bound_awards(b_hat, est, sigmas, base_sigma)
     raise ValueError(rule)
 
 

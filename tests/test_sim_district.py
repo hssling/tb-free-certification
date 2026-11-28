@@ -42,3 +42,15 @@ def test_cases_needed_returns_grid_value_or_none():
     assert m in (30, 50, 75, 100, 150, 200, 300)
     big = cases_needed(baselines=BASE, sigma_drug=2.0, deff=3.0, q=0.8, n_rep=2000, rng=np.random.default_rng(4))
     assert big is None
+
+
+def test_larger_survey_reduces_direct_error_when_extra_error_fixed():
+    from tbfree.sim_district import draw_estimates
+    sig = {"indirect": 0.17, "direct": 0.66, "drug": 0.46}
+    sds = []
+    for m in (30, 300):
+        b, e = draw_estimates(0.3, baselines=np.array([200.0]), sigmas=sig, base_sigma=0.0, m=m, deff=2.0, q=0.8,
+                              n_rep=200000, rng=np.random.default_rng(10))
+        sds.append(np.log(e[:, 1] / 140.0).std())
+    assert sds[0] == pytest.approx(0.66, abs=0.01)   # calibrated at the 2020 design
+    assert sds[1] < sds[0] - 0.03                    # sampling error shrinks with more cases

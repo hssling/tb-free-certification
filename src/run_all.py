@@ -41,6 +41,13 @@ def _r(x):
     return x
 
 
+def fmt_cases(m: int | None, grid_min: int = 30, grid_max: int = 300) -> str:
+    """Survey case target as reported: '> 300' if no grid value qualifies, '<= 30' at the grid floor."""
+    if m is None:
+        return f"> {grid_max}"
+    return f"<= {grid_min}" if m == grid_min else str(m)
+
+
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -62,9 +69,9 @@ def build() -> dict:
                                                      deff=deff, q=q, n_rep=N_REP, rng=rng) for d in D_GRID}
     need = {}
     for deff in (1.0, 2.0, 3.0):
-        for label, sd in (("with_drug_error", sig["drug"]), ("survey_only", 0.0)):
-            need[f"deff{deff}_{label}"] = cases_needed(baselines=t["baseline"], sigma_drug=sd, deff=deff, q=0.8,
-                                                       n_rep=N_REP, rng=rng)
+        for label, sd in (("with_drug_error", sig["drug"]), ("drug_exact", 0.0)):
+            need[f"deff{deff}_{label}"] = fmt_cases(cases_needed(baselines=t["baseline"], sigma_drug=sd, deff=deff, q=0.8,
+                                                       n_rep=N_REP, rng=rng))
     main_key = f"base{MAIN['base_sigma']}_deff{MAIN['deff']}_q{MAIN['q']}"
     dist = {"grid_m30": grid, "main_key": main_key, "cases_needed": need}
 
