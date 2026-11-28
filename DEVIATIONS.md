@@ -26,3 +26,6 @@
    increase and below-44 gates use point estimates. (c) Survey cases needed is reported as text: "> 300" when no
    grid value qualifies, "<= 30" at the grid floor; the drug-error-free variant is labelled "drug_exact".
    Primary outcomes P1-P3 use the 2020 design and are unchanged.
+7. 28 Nov 2026 - Replicates raised from 10,000 to 100,000 per cell (the plan's minimum is 10,000) so that
+   numbers quoted from different sections agree to rounding; primary outcomes P2 and P3 now take the
+   published-rule values from the same draws as the alternative rules (common random numbers).

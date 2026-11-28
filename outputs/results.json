@@ -1,14 +1,15 @@
 {
  "primary": {
   "P1_share_award_changes_when_one_method_dropped": 0.534247,
-  "P2_p_any_award_true_decline_10": 0.2216,
-  "P2_p_no_award_true_decline_30": 0.451,
+  "P2_p_any_award_true_decline_10": 0.22178,
+  "P2_p_no_award_true_decline_30": 0.45831,
   "P3": {
-   "handbook_inc187.0": 0.0041,
-   "handbook_inc44.0": 0.0041,
-   "alternative_inc187.0": 0.0902,
-   "alternative_inc44.0": 0.2186
-  }
+   "handbook_inc187.0": 0.00415,
+   "handbook_inc44.0": 0.00515,
+   "alternative_inc187.0": 0.09539,
+   "alternative_inc44.0": 0.22134
+  },
+  "note": "P2 and P3 use the same draws as the alternative rules in 'policy' (common random numbers)."
  },
  "empirical": {
   "reproduce": {
@@ -288,2432 +289,2432 @@
   "grid_m30": {
    "base0.0_deff1.0_q0.6": {
     "0.0": {
-     "none": 0.8991,
-     "bronze": 0.0777,
-     "silver": 0.019,
-     "gold": 0.0012,
-     "tb_free": 0.003
+     "none": 0.89885,
+     "bronze": 0.07755,
+     "silver": 0.01932,
+     "gold": 0.00122,
+     "tb_free": 0.00306
     },
     "0.05": {
-     "none": 0.8543,
-     "bronze": 0.1118,
-     "silver": 0.0286,
-     "gold": 0.0021,
-     "tb_free": 0.0032
+     "none": 0.85869,
+     "bronze": 0.108,
+     "silver": 0.02736,
+     "gold": 0.00241,
+     "tb_free": 0.00354
     },
     "0.1": {
-     "none": 0.7939,
-     "bronze": 0.1552,
-     "silver": 0.0421,
-     "gold": 0.0042,
-     "tb_free": 0.0046
+     "none": 0.79866,
+     "bronze": 0.15054,
+     "silver": 0.04227,
+     "gold": 0.00361,
+     "tb_free": 0.00492
     },
     "0.15": {
-     "none": 0.7359,
-     "bronze": 0.1906,
-     "silver": 0.0601,
-     "gold": 0.0075,
-     "tb_free": 0.0059
+     "none": 0.73212,
+     "bronze": 0.19422,
+     "silver": 0.06209,
+     "gold": 0.00582,
+     "tb_free": 0.00575
     },
     "0.2": {
-     "none": 0.6575,
-     "bronze": 0.2436,
-     "silver": 0.0848,
-     "gold": 0.0089,
-     "tb_free": 0.0052
+     "none": 0.65129,
+     "bronze": 0.24247,
+     "silver": 0.09128,
+     "gold": 0.00904,
+     "tb_free": 0.00592
     },
     "0.25": {
-     "none": 0.5637,
-     "bronze": 0.2829,
-     "silver": 0.1309,
-     "gold": 0.0143,
-     "tb_free": 0.0082
+     "none": 0.56215,
+     "bronze": 0.28063,
+     "silver": 0.1352,
+     "gold": 0.01412,
+     "tb_free": 0.0079
     },
     "0.3": {
-     "none": 0.4615,
-     "bronze": 0.3075,
-     "silver": 0.2006,
-     "gold": 0.0211,
-     "tb_free": 0.0093
+     "none": 0.46872,
+     "bronze": 0.30753,
+     "silver": 0.19417,
+     "gold": 0.02083,
+     "tb_free": 0.00875
     },
     "0.35": {
-     "none": 0.375,
-     "bronze": 0.3082,
-     "silver": 0.2713,
-     "gold": 0.0365,
-     "tb_free": 0.009
+     "none": 0.37459,
+     "bronze": 0.30335,
+     "silver": 0.27792,
+     "gold": 0.03412,
+     "tb_free": 0.01002
     },
     "0.4": {
-     "none": 0.2908,
-     "bronze": 0.2724,
-     "silver": 0.3729,
-     "gold": 0.0535,
-     "tb_free": 0.0104
+     "none": 0.29155,
+     "bronze": 0.26735,
+     "silver": 0.37534,
+     "gold": 0.05456,
+     "tb_free": 0.0112
     },
     "0.45": {
-     "none": 0.2215,
-     "bronze": 0.2042,
-     "silver": 0.4703,
-     "gold": 0.0909,
-     "tb_free": 0.0131
+     "none": 0.2199,
+     "bronze": 0.2063,
+     "silver": 0.46792,
+     "gold": 0.09264,
+     "tb_free": 0.01324
     },
     "0.5": {
-     "none": 0.1552,
-     "bronze": 0.1401,
-     "silver": 0.5233,
-     "gold": 0.1631,
-     "tb_free": 0.0183
+     "none": 0.16022,
+     "bronze": 0.13828,
+     "silver": 0.52461,
+     "gold": 0.15884,
+     "tb_free": 0.01805
     },
     "0.55": {
-     "none": 0.109,
-     "bronze": 0.0816,
-     "silver": 0.5049,
-     "gold": 0.2765,
-     "tb_free": 0.028
+     "none": 0.11108,
+     "bronze": 0.08239,
+     "silver": 0.50104,
+     "gold": 0.27762,
+     "tb_free": 0.02787
     },
     "0.6": {
-     "none": 0.0683,
-     "bronze": 0.0393,
-     "silver": 0.4014,
-     "gold": 0.4423,
-     "tb_free": 0.0487
+     "none": 0.07127,
+     "bronze": 0.04036,
+     "silver": 0.3953,
+     "gold": 0.44457,
+     "tb_free": 0.0485
     },
     "0.65": {
-     "none": 0.0404,
-     "bronze": 0.0202,
-     "silver": 0.2372,
-     "gold": 0.6106,
-     "tb_free": 0.0916
+     "none": 0.04137,
+     "bronze": 0.01848,
+     "silver": 0.23505,
+     "gold": 0.61677,
+     "tb_free": 0.08833
     },
     "0.7": {
-     "none": 0.0235,
-     "bronze": 0.007,
-     "silver": 0.1135,
-     "gold": 0.6994,
-     "tb_free": 0.1566
+     "none": 0.02213,
+     "bronze": 0.00704,
+     "silver": 0.10827,
+     "gold": 0.70076,
+     "tb_free": 0.1618
     },
     "0.75": {
-     "none": 0.0098,
-     "bronze": 0.0017,
-     "silver": 0.0354,
-     "gold": 0.6289,
-     "tb_free": 0.3242
+     "none": 0.01005,
+     "bronze": 0.0019,
+     "silver": 0.03533,
+     "gold": 0.63597,
+     "tb_free": 0.31675
     },
     "0.8": {
-     "none": 0.0034,
-     "bronze": 0.0007,
-     "silver": 0.0103,
-     "gold": 0.3745,
-     "tb_free": 0.6111
+     "none": 0.00362,
+     "bronze": 0.00024,
+     "silver": 0.00869,
+     "gold": 0.37083,
+     "tb_free": 0.61662
     },
     "0.85": {
-     "none": 0.0009,
-     "bronze": 0.0,
-     "silver": 0.0012,
-     "gold": 0.0881,
-     "tb_free": 0.9098
+     "none": 0.00054,
+     "bronze": 3e-05,
+     "silver": 0.00089,
+     "gold": 0.08763,
+     "tb_free": 0.91091
     },
     "0.9": {
-     "none": 0.0,
+     "none": 9e-05,
      "bronze": 0.0,
      "silver": 0.0,
-     "gold": 0.006,
-     "tb_free": 0.994
+     "gold": 0.00608,
+     "tb_free": 0.99383
     }
    },
    "base0.0_deff1.0_q0.8": {
     "0.0": {
-     "none": 0.895,
-     "bronze": 0.0781,
-     "silver": 0.0216,
-     "gold": 0.0014,
-     "tb_free": 0.0039
+     "none": 0.9001,
+     "bronze": 0.07547,
+     "silver": 0.01971,
+     "gold": 0.00139,
+     "tb_free": 0.00333
     },
     "0.05": {
-     "none": 0.8634,
-     "bronze": 0.1018,
-     "silver": 0.0272,
-     "gold": 0.0038,
-     "tb_free": 0.0038
+     "none": 0.85459,
+     "bronze": 0.10919,
+     "silver": 0.02975,
+     "gold": 0.00219,
+     "tb_free": 0.00428
     },
     "0.1": {
-     "none": 0.7984,
-     "bronze": 0.151,
-     "silver": 0.0419,
-     "gold": 0.004,
-     "tb_free": 0.0047
+     "none": 0.79761,
+     "bronze": 0.15044,
+     "silver": 0.04338,
+     "gold": 0.00366,
+     "tb_free": 0.00491
     },
     "0.15": {
-     "none": 0.7349,
-     "bronze": 0.196,
-     "silver": 0.0574,
-     "gold": 0.0063,
-     "tb_free": 0.0054
+     "none": 0.72541,
+     "bronze": 0.20245,
+     "silver": 0.05995,
+     "gold": 0.00627,
+     "tb_free": 0.00592
     },
     "0.2": {
-     "none": 0.6437,
-     "bronze": 0.2562,
-     "silver": 0.0828,
-     "gold": 0.0106,
-     "tb_free": 0.0067
+     "none": 0.63842,
+     "bronze": 0.25881,
+     "silver": 0.08602,
+     "gold": 0.0098,
+     "tb_free": 0.00695
     },
     "0.25": {
-     "none": 0.5388,
-     "bronze": 0.3075,
-     "silver": 0.1334,
-     "gold": 0.0128,
-     "tb_free": 0.0075
+     "none": 0.54521,
+     "bronze": 0.30655,
+     "silver": 0.12574,
+     "gold": 0.01434,
+     "tb_free": 0.00816
     },
     "0.3": {
-     "none": 0.449,
-     "bronze": 0.3372,
-     "silver": 0.1875,
-     "gold": 0.0192,
-     "tb_free": 0.0071
+     "none": 0.44789,
+     "bronze": 0.33789,
+     "silver": 0.18353,
+     "gold": 0.02222,
+     "tb_free": 0.00847
     },
     "0.35": {
-     "none": 0.3615,
-     "bronze": 0.3207,
-     "silver": 0.2695,
-     "gold": 0.0359,
-     "tb_free": 0.0124
+     "none": 0.36013,
+     "bronze": 0.32829,
+     "silver": 0.26748,
+     "gold": 0.03416,
+     "tb_free": 0.00994
     },
     "0.4": {
-     "none": 0.2881,
-     "bronze": 0.2709,
-     "silver": 0.3782,
-     "gold": 0.0515,
+     "none": 0.27913,
+     "bronze": 0.27803,
+     "silver": 0.37847,
+     "gold": 0.05307,
      "tb_free": 0.0113
     },
     "0.45": {
-     "none": 0.2114,
-     "bronze": 0.2007,
-     "silver": 0.4867,
-     "gold": 0.0875,
-     "tb_free": 0.0137
+     "none": 0.21497,
+     "bronze": 0.19876,
+     "silver": 0.49014,
+     "gold": 0.08375,
+     "tb_free": 0.01238
     },
     "0.5": {
-     "none": 0.1558,
-     "bronze": 0.1221,
-     "silver": 0.5665,
-     "gold": 0.1392,
-     "tb_free": 0.0164
+     "none": 0.15466,
+     "bronze": 0.12137,
+     "silver": 0.55859,
+     "gold": 0.1476,
+     "tb_free": 0.01778
     },
     "0.55": {
-     "none": 0.1091,
-     "bronze": 0.061,
-     "silver": 0.5324,
-     "gold": 0.2689,
-     "tb_free": 0.0286
+     "none": 0.10908,
+     "bronze": 0.0644,
+     "silver": 0.53724,
+     "gold": 0.26101,
+     "tb_free": 0.02827
     },
     "0.6": {
-     "none": 0.0697,
-     "bronze": 0.0327,
-     "silver": 0.3996,
-     "gold": 0.4494,
-     "tb_free": 0.0486
+     "none": 0.07038,
+     "bronze": 0.03385,
+     "silver": 0.40184,
+     "gold": 0.44517,
+     "tb_free": 0.04876
     },
     "0.65": {
-     "none": 0.0441,
-     "bronze": 0.015,
-     "silver": 0.2177,
-     "gold": 0.6343,
-     "tb_free": 0.0889
+     "none": 0.04246,
+     "bronze": 0.01638,
+     "silver": 0.21843,
+     "gold": 0.63177,
+     "tb_free": 0.09096
     },
     "0.7": {
-     "none": 0.0257,
-     "bronze": 0.0073,
-     "silver": 0.0938,
-     "gold": 0.7092,
-     "tb_free": 0.164
+     "none": 0.02168,
+     "bronze": 0.00683,
+     "silver": 0.08984,
+     "gold": 0.72223,
+     "tb_free": 0.15942
     },
     "0.75": {
-     "none": 0.0096,
-     "bronze": 0.002,
-     "silver": 0.0323,
-     "gold": 0.6538,
-     "tb_free": 0.3023
+     "none": 0.0099,
+     "bronze": 0.00208,
+     "silver": 0.0317,
+     "gold": 0.64939,
+     "tb_free": 0.30693
     },
     "0.8": {
-     "none": 0.0031,
-     "bronze": 0.0004,
-     "silver": 0.0081,
-     "gold": 0.3674,
-     "tb_free": 0.621
+     "none": 0.00344,
+     "bronze": 0.0003,
+     "silver": 0.00843,
+     "gold": 0.36506,
+     "tb_free": 0.62277
     },
     "0.85": {
-     "none": 0.0012,
-     "bronze": 0.0,
-     "silver": 0.0009,
-     "gold": 0.0756,
-     "tb_free": 0.9223
+     "none": 0.00067,
+     "bronze": 3e-05,
+     "silver": 0.00097,
+     "gold": 0.07647,
+     "tb_free": 0.92186
     },
     "0.9": {
-     "none": 0.0,
+     "none": 8e-05,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0079,
-     "tb_free": 0.9921
+     "silver": 3e-05,
+     "gold": 0.00643,
+     "tb_free": 0.99346
     }
    },
    "base0.0_deff2.0_q0.6": {
     "0.0": {
-     "none": 0.895,
-     "bronze": 0.0799,
-     "silver": 0.0213,
-     "gold": 0.0018,
-     "tb_free": 0.002
+     "none": 0.89796,
+     "bronze": 0.07838,
+     "silver": 0.01939,
+     "gold": 0.00139,
+     "tb_free": 0.00288
     },
     "0.05": {
-     "none": 0.8566,
-     "bronze": 0.111,
-     "silver": 0.0261,
-     "gold": 0.0024,
-     "tb_free": 0.0039
+     "none": 0.85394,
+     "bronze": 0.11116,
+     "silver": 0.02907,
+     "gold": 0.00217,
+     "tb_free": 0.00366
     },
     "0.1": {
-     "none": 0.8023,
-     "bronze": 0.1482,
-     "silver": 0.042,
-     "gold": 0.004,
-     "tb_free": 0.0035
+     "none": 0.79596,
+     "bronze": 0.15103,
+     "silver": 0.04428,
+     "gold": 0.00393,
+     "tb_free": 0.0048
     },
     "0.15": {
-     "none": 0.7279,
-     "bronze": 0.1922,
-     "silver": 0.0694,
-     "gold": 0.006,
-     "tb_free": 0.0045
+     "none": 0.72717,
+     "bronze": 0.19634,
+     "silver": 0.06455,
+     "gold": 0.00637,
+     "tb_free": 0.00557
     },
     "0.2": {
-     "none": 0.636,
-     "bronze": 0.2481,
-     "silver": 0.0994,
-     "gold": 0.0091,
-     "tb_free": 0.0074
+     "none": 0.64808,
+     "bronze": 0.24253,
+     "silver": 0.09326,
+     "gold": 0.00914,
+     "tb_free": 0.00699
     },
     "0.25": {
-     "none": 0.562,
-     "bronze": 0.2749,
-     "silver": 0.1433,
-     "gold": 0.0131,
-     "tb_free": 0.0067
+     "none": 0.55724,
+     "bronze": 0.28164,
+     "silver": 0.1375,
+     "gold": 0.01578,
+     "tb_free": 0.00784
     },
     "0.3": {
-     "none": 0.4633,
-     "bronze": 0.3117,
-     "silver": 0.1932,
-     "gold": 0.0229,
-     "tb_free": 0.0089
+     "none": 0.46678,
+     "bronze": 0.30566,
+     "silver": 0.19548,
+     "gold": 0.02309,
+     "tb_free": 0.00899
     },
     "0.35": {
-     "none": 0.3765,
-     "bronze": 0.2988,
-     "silver": 0.2773,
-     "gold": 0.038,
-     "tb_free": 0.0094
+     "none": 0.37785,
+     "bronze": 0.30004,
+     "silver": 0.27645,
+     "gold": 0.0358,
+     "tb_free": 0.00986
     },
     "0.4": {
-     "none": 0.2931,
-     "bronze": 0.2682,
-     "silver": 0.3711,
-     "gold": 0.0578,
-     "tb_free": 0.0098
+     "none": 0.29636,
+     "bronze": 0.26037,
+     "silver": 0.37338,
+     "gold": 0.05872,
+     "tb_free": 0.01117
     },
     "0.45": {
-     "none": 0.2237,
-     "bronze": 0.1997,
-     "silver": 0.4691,
-     "gold": 0.0935,
-     "tb_free": 0.014
+     "none": 0.22479,
+     "bronze": 0.20115,
+     "silver": 0.46524,
+     "gold": 0.09523,
+     "tb_free": 0.01359
     },
     "0.5": {
-     "none": 0.1634,
-     "bronze": 0.1266,
-     "silver": 0.5237,
-     "gold": 0.1651,
-     "tb_free": 0.0212
+     "none": 0.16354,
+     "bronze": 0.13359,
+     "silver": 0.52085,
+     "gold": 0.16303,
+     "tb_free": 0.01899
     },
     "0.55": {
-     "none": 0.1176,
-     "bronze": 0.0693,
-     "silver": 0.5015,
-     "gold": 0.2806,
-     "tb_free": 0.031
+     "none": 0.11362,
+     "bronze": 0.07947,
+     "silver": 0.49716,
+     "gold": 0.28121,
+     "tb_free": 0.02854
     },
     "0.6": {
-     "none": 0.0727,
-     "bronze": 0.04,
-     "silver": 0.4011,
-     "gold": 0.4379,
-     "tb_free": 0.0483
+     "none": 0.0763,
+     "bronze": 0.03925,
+     "silver": 0.3907,
+     "gold": 0.44436,
+     "tb_free": 0.04939
     },
     "0.65": {
-     "none": 0.0474,
-     "bronze": 0.0179,
-     "silver": 0.2338,
-     "gold": 0.6117,
-     "tb_free": 0.0892
+     "none": 0.04508,
+     "bronze": 0.01835,
+     "silver": 0.23219,
+     "gold": 0.61424,
+     "tb_free": 0.09014
     },
     "0.7": {
-     "none": 0.0219,
-     "bronze": 0.0076,
-     "silver": 0.1058,
-     "gold": 0.702,
-     "tb_free": 0.1627
+     "none": 0.02484,
+     "bronze": 0.00687,
+     "silver": 0.10545,
+     "gold": 0.6989,
+     "tb_free": 0.16394
     },
     "0.75": {
-     "none": 0.0098,
-     "bronze": 0.0025,
-     "silver": 0.0328,
-     "gold": 0.6335,
-     "tb_free": 0.3214
+     "none": 0.01171,
+     "bronze": 0.0019,
+     "silver": 0.03529,
+     "gold": 0.63182,
+     "tb_free": 0.31928
     },
     "0.8": {
-     "none": 0.0048,
-     "bronze": 0.0,
-     "silver": 0.0082,
-     "gold": 0.3704,
-     "tb_free": 0.6166
+     "none": 0.00403,
+     "bronze": 0.00034,
+     "silver": 0.00846,
+     "gold": 0.36677,
+     "tb_free": 0.6204
     },
     "0.85": {
-     "none": 0.0009,
-     "bronze": 0.0,
-     "silver": 0.001,
-     "gold": 0.0914,
-     "tb_free": 0.9067
+     "none": 0.00102,
+     "bronze": 1e-05,
+     "silver": 0.00111,
+     "gold": 0.08949,
+     "tb_free": 0.90837
     },
     "0.9": {
-     "none": 0.0001,
+     "none": 0.00012,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0059,
-     "tb_free": 0.994
+     "silver": 4e-05,
+     "gold": 0.0063,
+     "tb_free": 0.99354
     }
    },
    "base0.0_deff2.0_q0.8": {
     "0.0": {
-     "none": 0.901,
-     "bronze": 0.0756,
-     "silver": 0.0193,
-     "gold": 0.0009,
-     "tb_free": 0.0032
+     "none": 0.89768,
+     "bronze": 0.07616,
+     "silver": 0.02127,
+     "gold": 0.00154,
+     "tb_free": 0.00335
     },
     "0.05": {
-     "none": 0.855,
-     "bronze": 0.1101,
-     "silver": 0.029,
-     "gold": 0.0023,
-     "tb_free": 0.0036
+     "none": 0.85457,
+     "bronze": 0.1077,
+     "silver": 0.03106,
+     "gold": 0.00241,
+     "tb_free": 0.00426
     },
     "0.1": {
-     "none": 0.7987,
-     "bronze": 0.1521,
-     "silver": 0.041,
-     "gold": 0.0035,
-     "tb_free": 0.0047
+     "none": 0.79334,
+     "bronze": 0.15167,
+     "silver": 0.04534,
+     "gold": 0.00391,
+     "tb_free": 0.00574
     },
     "0.15": {
-     "none": 0.7151,
-     "bronze": 0.2054,
-     "silver": 0.0662,
-     "gold": 0.0065,
-     "tb_free": 0.0068
+     "none": 0.72247,
+     "bronze": 0.20114,
+     "silver": 0.0635,
+     "gold": 0.00689,
+     "tb_free": 0.006
     },
     "0.2": {
-     "none": 0.6363,
-     "bronze": 0.2619,
-     "silver": 0.0842,
-     "gold": 0.0103,
-     "tb_free": 0.0073
+     "none": 0.63813,
+     "bronze": 0.25589,
+     "silver": 0.0889,
+     "gold": 0.00992,
+     "tb_free": 0.00716
     },
     "0.25": {
-     "none": 0.5413,
-     "bronze": 0.306,
-     "silver": 0.1285,
-     "gold": 0.0161,
-     "tb_free": 0.0081
+     "none": 0.54312,
+     "bronze": 0.30718,
+     "silver": 0.12648,
+     "gold": 0.01532,
+     "tb_free": 0.0079
     },
     "0.3": {
-     "none": 0.4537,
-     "bronze": 0.334,
-     "silver": 0.1821,
-     "gold": 0.0212,
-     "tb_free": 0.009
+     "none": 0.4481,
+     "bronze": 0.33446,
+     "silver": 0.1848,
+     "gold": 0.02397,
+     "tb_free": 0.00867
     },
     "0.35": {
-     "none": 0.3529,
-     "bronze": 0.3231,
-     "silver": 0.2772,
-     "gold": 0.0386,
-     "tb_free": 0.0082
+     "none": 0.35696,
+     "bronze": 0.32502,
+     "silver": 0.27178,
+     "gold": 0.03624,
+     "tb_free": 0.01
     },
     "0.4": {
-     "none": 0.2858,
-     "bronze": 0.2666,
-     "silver": 0.3777,
-     "gold": 0.0574,
-     "tb_free": 0.0125
+     "none": 0.28085,
+     "bronze": 0.27206,
+     "silver": 0.38103,
+     "gold": 0.05524,
+     "tb_free": 0.01082
     },
     "0.45": {
-     "none": 0.2128,
-     "bronze": 0.2005,
-     "silver": 0.4862,
-     "gold": 0.0878,
-     "tb_free": 0.0127
+     "none": 0.21866,
+     "bronze": 0.19407,
+     "silver": 0.48594,
+     "gold": 0.08813,
+     "tb_free": 0.0132
     },
     "0.5": {
-     "none": 0.163,
-     "bronze": 0.113,
-     "silver": 0.5582,
-     "gold": 0.147,
-     "tb_free": 0.0188
+     "none": 0.15814,
+     "bronze": 0.11896,
+     "silver": 0.55652,
+     "gold": 0.14827,
+     "tb_free": 0.01811
     },
     "0.55": {
-     "none": 0.1119,
-     "bronze": 0.0648,
-     "silver": 0.5256,
-     "gold": 0.2666,
-     "tb_free": 0.0311
+     "none": 0.11289,
+     "bronze": 0.06328,
+     "silver": 0.52958,
+     "gold": 0.26538,
+     "tb_free": 0.02887
     },
     "0.6": {
-     "none": 0.0765,
-     "bronze": 0.0331,
-     "silver": 0.3902,
-     "gold": 0.4483,
-     "tb_free": 0.0519
+     "none": 0.07551,
+     "bronze": 0.03289,
+     "silver": 0.39531,
+     "gold": 0.4458,
+     "tb_free": 0.05049
     },
     "0.65": {
-     "none": 0.0443,
-     "bronze": 0.0164,
-     "silver": 0.2045,
-     "gold": 0.6424,
-     "tb_free": 0.0924
+     "none": 0.04526,
+     "bronze": 0.01608,
+     "silver": 0.21327,
+     "gold": 0.63432,
+     "tb_free": 0.09107
     },
     "0.7": {
-     "none": 0.0212,
-     "bronze": 0.0071,
-     "silver": 0.0897,
-     "gold": 0.7171,
-     "tb_free": 0.1649
+     "none": 0.02604,
+     "bronze": 0.0066,
+     "silver": 0.08816,
+     "gold": 0.71501,
+     "tb_free": 0.16419
     },
     "0.75": {
-     "none": 0.0117,
-     "bronze": 0.0025,
-     "silver": 0.0327,
-     "gold": 0.6413,
-     "tb_free": 0.3118
+     "none": 0.01119,
+     "bronze": 0.00188,
+     "silver": 0.03205,
+     "gold": 0.64542,
+     "tb_free": 0.30946
     },
     "0.8": {
      "none": 0.0043,
-     "bronze": 0.0002,
-     "silver": 0.0078,
-     "gold": 0.3613,
-     "tb_free": 0.6264
+     "bronze": 0.0004,
+     "silver": 0.00848,
+     "gold": 0.36538,
+     "tb_free": 0.62144
     },
     "0.85": {
-     "none": 0.0007,
-     "bronze": 0.0,
-     "silver": 0.0013,
-     "gold": 0.0693,
-     "tb_free": 0.9287
+     "none": 0.00103,
+     "bronze": 4e-05,
+     "silver": 0.00116,
+     "gold": 0.07452,
+     "tb_free": 0.92325
     },
     "0.9": {
-     "none": 0.0001,
+     "none": 0.00018,
      "bronze": 0.0,
-     "silver": 0.0001,
-     "gold": 0.0059,
-     "tb_free": 0.9939
+     "silver": 2e-05,
+     "gold": 0.00673,
+     "tb_free": 0.99307
     }
    },
    "base0.0_deff3.0_q0.6": {
     "0.0": {
-     "none": 0.8941,
-     "bronze": 0.0795,
-     "silver": 0.0215,
-     "gold": 0.0012,
-     "tb_free": 0.0037
+     "none": 0.89151,
+     "bronze": 0.08146,
+     "silver": 0.02233,
+     "gold": 0.00155,
+     "tb_free": 0.00315
     },
     "0.05": {
-     "none": 0.8478,
-     "bronze": 0.1127,
-     "silver": 0.0335,
-     "gold": 0.0021,
-     "tb_free": 0.0039
+     "none": 0.85049,
+     "bronze": 0.11122,
+     "silver": 0.03167,
+     "gold": 0.00262,
+     "tb_free": 0.004
     },
     "0.1": {
-     "none": 0.7929,
-     "bronze": 0.1524,
-     "silver": 0.0455,
-     "gold": 0.0043,
-     "tb_free": 0.0049
+     "none": 0.79455,
+     "bronze": 0.14988,
+     "silver": 0.04638,
+     "gold": 0.00453,
+     "tb_free": 0.00466
     },
     "0.15": {
-     "none": 0.7192,
-     "bronze": 0.2003,
-     "silver": 0.0674,
-     "gold": 0.0076,
-     "tb_free": 0.0055
+     "none": 0.72563,
+     "bronze": 0.19505,
+     "silver": 0.06678,
+     "gold": 0.00703,
+     "tb_free": 0.00551
     },
     "0.2": {
-     "none": 0.6489,
-     "bronze": 0.236,
-     "silver": 0.099,
-     "gold": 0.0101,
-     "tb_free": 0.006
+     "none": 0.64459,
+     "bronze": 0.24119,
+     "silver": 0.0968,
+     "gold": 0.01079,
+     "tb_free": 0.00663
     },
     "0.25": {
-     "none": 0.5546,
-     "bronze": 0.282,
-     "silver": 0.1427,
-     "gold": 0.0138,
-     "tb_free": 0.0069
+     "none": 0.55825,
+     "bronze": 0.2779,
+     "silver": 0.13979,
+     "gold": 0.01599,
+     "tb_free": 0.00807
     },
     "0.3": {
-     "none": 0.4678,
-     "bronze": 0.2976,
-     "silver": 0.1995,
-     "gold": 0.0263,
-     "tb_free": 0.0088
+     "none": 0.46438,
+     "bronze": 0.30349,
+     "silver": 0.19964,
+     "gold": 0.02385,
+     "tb_free": 0.00864
     },
     "0.35": {
-     "none": 0.375,
-     "bronze": 0.2878,
-     "silver": 0.2888,
-     "gold": 0.0377,
-     "tb_free": 0.0107
+     "none": 0.3787,
+     "bronze": 0.29316,
+     "silver": 0.27944,
+     "gold": 0.03934,
+     "tb_free": 0.00936
     },
     "0.4": {
-     "none": 0.2934,
-     "bronze": 0.257,
-     "silver": 0.3761,
-     "gold": 0.0608,
-     "tb_free": 0.0127
+     "none": 0.29699,
+     "bronze": 0.2573,
+     "silver": 0.37338,
+     "gold": 0.06144,
+     "tb_free": 0.01089
     },
     "0.45": {
-     "none": 0.2198,
-     "bronze": 0.194,
-     "silver": 0.4717,
-     "gold": 0.0995,
-     "tb_free": 0.015
+     "none": 0.2242,
+     "bronze": 0.19749,
+     "silver": 0.46541,
+     "gold": 0.0991,
+     "tb_free": 0.0138
     },
     "0.5": {
-     "none": 0.1669,
-     "bronze": 0.1278,
-     "silver": 0.5134,
-     "gold": 0.1725,
-     "tb_free": 0.0194
+     "none": 0.16722,
+     "bronze": 0.13258,
+     "silver": 0.51137,
+     "gold": 0.16983,
+     "tb_free": 0.019
     },
     "0.55": {
-     "none": 0.1173,
-     "bronze": 0.0786,
-     "silver": 0.4966,
-     "gold": 0.2791,
-     "tb_free": 0.0284
+     "none": 0.11865,
+     "bronze": 0.07679,
+     "silver": 0.49148,
+     "gold": 0.28365,
+     "tb_free": 0.02943
     },
     "0.6": {
-     "none": 0.0781,
-     "bronze": 0.0416,
-     "silver": 0.3808,
-     "gold": 0.4485,
-     "tb_free": 0.051
+     "none": 0.07798,
+     "bronze": 0.0408,
+     "silver": 0.38292,
+     "gold": 0.44752,
+     "tb_free": 0.05078
     },
     "0.65": {
-     "none": 0.0474,
-     "bronze": 0.0176,
-     "silver": 0.2369,
-     "gold": 0.6125,
-     "tb_free": 0.0856
+     "none": 0.0495,
+     "bronze": 0.01857,
+     "silver": 0.22871,
+     "gold": 0.61039,
+     "tb_free": 0.09283
     },
     "0.7": {
-     "none": 0.027,
-     "bronze": 0.0073,
-     "silver": 0.1038,
-     "gold": 0.7009,
-     "tb_free": 0.161
+     "none": 0.02703,
+     "bronze": 0.00728,
+     "silver": 0.10575,
+     "gold": 0.69275,
+     "tb_free": 0.16719
     },
     "0.75": {
-     "none": 0.0115,
-     "bronze": 0.0018,
-     "silver": 0.0361,
-     "gold": 0.6302,
-     "tb_free": 0.3204
+     "none": 0.01326,
+     "bronze": 0.00214,
+     "silver": 0.03599,
+     "gold": 0.62797,
+     "tb_free": 0.32064
     },
     "0.8": {
-     "none": 0.0051,
-     "bronze": 0.001,
-     "silver": 0.0086,
-     "gold": 0.3659,
-     "tb_free": 0.6194
+     "none": 0.00487,
+     "bronze": 0.00043,
+     "silver": 0.00884,
+     "gold": 0.36708,
+     "tb_free": 0.61878
     },
     "0.85": {
-     "none": 0.0021,
-     "bronze": 0.0001,
-     "silver": 0.0011,
-     "gold": 0.092,
-     "tb_free": 0.9047
+     "none": 0.00139,
+     "bronze": 2e-05,
+     "silver": 0.00106,
+     "gold": 0.08946,
+     "tb_free": 0.90807
     },
     "0.9": {
-     "none": 0.0,
+     "none": 0.00021,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0074,
-     "tb_free": 0.9926
+     "silver": 3e-05,
+     "gold": 0.00661,
+     "tb_free": 0.99315
     }
    },
    "base0.0_deff3.0_q0.8": {
     "0.0": {
-     "none": 0.8895,
-     "bronze": 0.0841,
-     "silver": 0.0217,
-     "gold": 0.0017,
-     "tb_free": 0.003
+     "none": 0.89458,
+     "bronze": 0.07709,
+     "silver": 0.02283,
+     "gold": 0.00204,
+     "tb_free": 0.00346
     },
     "0.05": {
-     "none": 0.8455,
-     "bronze": 0.1139,
-     "silver": 0.0322,
-     "gold": 0.0035,
-     "tb_free": 0.0049
+     "none": 0.84944,
+     "bronze": 0.10962,
+     "silver": 0.03357,
+     "gold": 0.00315,
+     "tb_free": 0.00422
     },
     "0.1": {
-     "none": 0.7847,
-     "bronze": 0.1588,
-     "silver": 0.0471,
-     "gold": 0.0047,
-     "tb_free": 0.0047
+     "none": 0.78902,
+     "bronze": 0.15344,
+     "silver": 0.04713,
+     "gold": 0.00525,
+     "tb_free": 0.00516
     },
     "0.15": {
-     "none": 0.7164,
-     "bronze": 0.203,
-     "silver": 0.0654,
-     "gold": 0.0085,
-     "tb_free": 0.0067
+     "none": 0.71834,
+     "bronze": 0.20312,
+     "silver": 0.06569,
+     "gold": 0.00706,
+     "tb_free": 0.00579
     },
     "0.2": {
-     "none": 0.633,
-     "bronze": 0.2585,
-     "silver": 0.0911,
-     "gold": 0.0108,
-     "tb_free": 0.0066
+     "none": 0.63124,
+     "bronze": 0.25752,
+     "silver": 0.0931,
+     "gold": 0.01098,
+     "tb_free": 0.00716
     },
     "0.25": {
-     "none": 0.5399,
-     "bronze": 0.3091,
-     "silver": 0.1286,
-     "gold": 0.0151,
-     "tb_free": 0.0073
+     "none": 0.53864,
+     "bronze": 0.30661,
+     "silver": 0.13025,
+     "gold": 0.01642,
+     "tb_free": 0.00808
     },
     "0.3": {
-     "none": 0.4553,
-     "bronze": 0.3254,
-     "silver": 0.1881,
-     "gold": 0.023,
-     "tb_free": 0.0082
+     "none": 0.45101,
+     "bronze": 0.32838,
+     "silver": 0.18705,
+     "gold": 0.02484,
+     "tb_free": 0.00872
     },
     "0.35": {
-     "none": 0.3581,
-     "bronze": 0.3164,
-     "silver": 0.2759,
-     "gold": 0.0376,
-     "tb_free": 0.012
+     "none": 0.363,
+     "bronze": 0.31805,
+     "silver": 0.27166,
+     "gold": 0.03791,
+     "tb_free": 0.00938
     },
     "0.4": {
-     "none": 0.2872,
-     "bronze": 0.2693,
-     "silver": 0.376,
-     "gold": 0.058,
-     "tb_free": 0.0095
+     "none": 0.28731,
+     "bronze": 0.26324,
+     "silver": 0.3806,
+     "gold": 0.05676,
+     "tb_free": 0.01209
     },
     "0.45": {
-     "none": 0.2174,
-     "bronze": 0.1917,
-     "silver": 0.488,
-     "gold": 0.0882,
-     "tb_free": 0.0147
+     "none": 0.21818,
+     "bronze": 0.18967,
+     "silver": 0.48792,
+     "gold": 0.09114,
+     "tb_free": 0.01309
     },
     "0.5": {
-     "none": 0.1603,
-     "bronze": 0.1177,
-     "silver": 0.5445,
-     "gold": 0.1581,
-     "tb_free": 0.0194
+     "none": 0.16391,
+     "bronze": 0.11466,
+     "silver": 0.54958,
+     "gold": 0.15361,
+     "tb_free": 0.01824
     },
     "0.55": {
-     "none": 0.1148,
-     "bronze": 0.0618,
-     "silver": 0.522,
-     "gold": 0.2733,
-     "tb_free": 0.0281
+     "none": 0.11824,
+     "bronze": 0.06227,
+     "silver": 0.52259,
+     "gold": 0.26765,
+     "tb_free": 0.02925
     },
     "0.6": {
-     "none": 0.0751,
-     "bronze": 0.0332,
-     "silver": 0.3783,
-     "gold": 0.4638,
-     "tb_free": 0.0496
+     "none": 0.0785,
+     "bronze": 0.03226,
+     "silver": 0.38794,
+     "gold": 0.44992,
+     "tb_free": 0.05138
     },
     "0.65": {
-     "none": 0.049,
-     "bronze": 0.0156,
-     "silver": 0.2152,
-     "gold": 0.625,
-     "tb_free": 0.0952
+     "none": 0.04804,
+     "bronze": 0.01639,
+     "silver": 0.21024,
+     "gold": 0.63323,
+     "tb_free": 0.0921
     },
     "0.7": {
-     "none": 0.0269,
-     "bronze": 0.0071,
-     "silver": 0.0837,
-     "gold": 0.7114,
-     "tb_free": 0.1709
+     "none": 0.02727,
+     "bronze": 0.00658,
+     "silver": 0.08573,
+     "gold": 0.71491,
+     "tb_free": 0.16551
     },
     "0.75": {
-     "none": 0.0134,
-     "bronze": 0.0025,
-     "silver": 0.0308,
-     "gold": 0.6426,
-     "tb_free": 0.3107
+     "none": 0.01351,
+     "bronze": 0.00188,
+     "silver": 0.03138,
+     "gold": 0.6419,
+     "tb_free": 0.31133
     },
     "0.8": {
-     "none": 0.0036,
-     "bronze": 0.0003,
-     "silver": 0.0091,
-     "gold": 0.3538,
-     "tb_free": 0.6332
+     "none": 0.00515,
+     "bronze": 0.00045,
+     "silver": 0.00815,
+     "gold": 0.36051,
+     "tb_free": 0.62574
     },
     "0.85": {
-     "none": 0.0018,
-     "bronze": 0.0,
-     "silver": 0.0012,
-     "gold": 0.0765,
-     "tb_free": 0.9205
+     "none": 0.00153,
+     "bronze": 2e-05,
+     "silver": 0.00097,
+     "gold": 0.07547,
+     "tb_free": 0.92201
     },
     "0.9": {
-     "none": 0.0,
+     "none": 0.00015,
      "bronze": 0.0,
      "silver": 0.0,
-     "gold": 0.0072,
-     "tb_free": 0.9928
+     "gold": 0.00654,
+     "tb_free": 0.99331
     }
    },
    "base0.1_deff1.0_q0.6": {
     "0.0": {
-     "none": 0.8818,
-     "bronze": 0.0864,
-     "silver": 0.0263,
-     "gold": 0.002,
-     "tb_free": 0.0035
+     "none": 0.88273,
+     "bronze": 0.08826,
+     "silver": 0.02434,
+     "gold": 0.00186,
+     "tb_free": 0.00281
     },
     "0.05": {
-     "none": 0.8426,
-     "bronze": 0.1168,
-     "silver": 0.0346,
-     "gold": 0.0025,
-     "tb_free": 0.0035
+     "none": 0.84194,
+     "bronze": 0.11654,
+     "silver": 0.03439,
+     "gold": 0.00301,
+     "tb_free": 0.00412
     },
     "0.1": {
-     "none": 0.7874,
-     "bronze": 0.1544,
-     "silver": 0.0498,
-     "gold": 0.0038,
-     "tb_free": 0.0046
+     "none": 0.78553,
+     "bronze": 0.15361,
+     "silver": 0.05159,
+     "gold": 0.0045,
+     "tb_free": 0.00477
     },
     "0.15": {
-     "none": 0.7254,
-     "bronze": 0.1917,
-     "silver": 0.0705,
-     "gold": 0.0077,
-     "tb_free": 0.0047
+     "none": 0.71992,
+     "bronze": 0.19295,
+     "silver": 0.07402,
+     "gold": 0.0073,
+     "tb_free": 0.00581
     },
     "0.2": {
-     "none": 0.6423,
-     "bronze": 0.2333,
-     "silver": 0.1053,
-     "gold": 0.0113,
-     "tb_free": 0.0078
+     "none": 0.64588,
+     "bronze": 0.23272,
+     "silver": 0.10401,
+     "gold": 0.0106,
+     "tb_free": 0.00679
     },
     "0.25": {
-     "none": 0.5582,
-     "bronze": 0.2659,
-     "silver": 0.1525,
-     "gold": 0.0151,
-     "tb_free": 0.0083
+     "none": 0.56551,
+     "bronze": 0.26148,
+     "silver": 0.14792,
+     "gold": 0.01736,
+     "tb_free": 0.00773
     },
     "0.3": {
-     "none": 0.4737,
-     "bronze": 0.2871,
-     "silver": 0.2052,
-     "gold": 0.0262,
-     "tb_free": 0.0078
+     "none": 0.47453,
+     "bronze": 0.2827,
+     "silver": 0.20844,
+     "gold": 0.02606,
+     "tb_free": 0.00827
     },
     "0.35": {
-     "none": 0.3907,
-     "bronze": 0.2812,
-     "silver": 0.2795,
-     "gold": 0.0383,
-     "tb_free": 0.0103
+     "none": 0.38689,
+     "bronze": 0.28094,
+     "silver": 0.28163,
+     "gold": 0.04085,
+     "tb_free": 0.00969
     },
     "0.4": {
-     "none": 0.3093,
-     "bronze": 0.2541,
-     "silver": 0.3573,
-     "gold": 0.0673,
-     "tb_free": 0.012
+     "none": 0.30295,
+     "bronze": 0.25249,
+     "silver": 0.3685,
+     "gold": 0.06486,
+     "tb_free": 0.0112
     },
     "0.45": {
-     "none": 0.2287,
-     "bronze": 0.2048,
-     "silver": 0.4432,
-     "gold": 0.1096,
-     "tb_free": 0.0137
+     "none": 0.23117,
+     "bronze": 0.2025,
+     "silver": 0.44503,
+     "gold": 0.10759,
+     "tb_free": 0.01371
     },
     "0.5": {
-     "none": 0.1631,
-     "bronze": 0.1462,
-     "silver": 0.4874,
-     "gold": 0.1845,
-     "tb_free": 0.0188
+     "none": 0.16793,
+     "bronze": 0.14534,
+     "silver": 0.48735,
+     "gold": 0.18034,
+     "tb_free": 0.01904
     },
     "0.55": {
-     "none": 0.115,
-     "bronze": 0.0883,
-     "silver": 0.4704,
-     "gold": 0.298,
-     "tb_free": 0.0283
+     "none": 0.11575,
+     "bronze": 0.09151,
+     "silver": 0.46911,
+     "gold": 0.29486,
+     "tb_free": 0.02877
     },
     "0.6": {
-     "none": 0.075,
-     "bronze": 0.047,
-     "silver": 0.3895,
-     "gold": 0.4411,
-     "tb_free": 0.0474
+     "none": 0.07462,
+     "bronze": 0.04743,
+     "silver": 0.3846,
+     "gold": 0.44419,
+     "tb_free": 0.04916
     },
     "0.65": {
-     "none": 0.0458,
-     "bronze": 0.0223,
-     "silver": 0.2467,
-     "gold": 0.5927,
-     "tb_free": 0.0925
+     "none": 0.04525,
+     "bronze": 0.02195,
+     "silver": 0.24717,
+     "gold": 0.59586,
+     "tb_free": 0.08977
     },
     "0.7": {
-     "none": 0.0243,
-     "bronze": 0.0085,
-     "silver": 0.1161,
-     "gold": 0.6724,
-     "tb_free": 0.1787
+     "none": 0.02442,
+     "bronze": 0.00868,
+     "silver": 0.12048,
+     "gold": 0.67616,
+     "tb_free": 0.17026
     },
     "0.75": {
-     "none": 0.0118,
-     "bronze": 0.0014,
-     "silver": 0.0438,
-     "gold": 0.6141,
-     "tb_free": 0.3289
+     "none": 0.01094,
+     "bronze": 0.00265,
+     "silver": 0.0413,
+     "gold": 0.61261,
+     "tb_free": 0.3325
     },
     "0.8": {
-     "none": 0.0039,
-     "bronze": 0.0006,
-     "silver": 0.009,
-     "gold": 0.3639,
-     "tb_free": 0.6226
+     "none": 0.0037,
+     "bronze": 0.00037,
+     "silver": 0.01049,
+     "gold": 0.36545,
+     "tb_free": 0.61999
     },
     "0.85": {
-     "none": 0.0009,
-     "bronze": 0.0,
-     "silver": 0.0017,
-     "gold": 0.0981,
-     "tb_free": 0.8993
+     "none": 0.00077,
+     "bronze": 2e-05,
+     "silver": 0.00133,
+     "gold": 0.09749,
+     "tb_free": 0.90039
     },
     "0.9": {
-     "none": 0.0,
+     "none": 8e-05,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0071,
-     "tb_free": 0.9929
+     "silver": 2e-05,
+     "gold": 0.00731,
+     "tb_free": 0.99259
     }
    },
    "base0.1_deff1.0_q0.8": {
     "0.0": {
-     "none": 0.8796,
-     "bronze": 0.0901,
-     "silver": 0.0239,
+     "none": 0.88242,
+     "bronze": 0.08808,
+     "silver": 0.02422,
      "gold": 0.0021,
-     "tb_free": 0.0043
+     "tb_free": 0.00318
     },
     "0.05": {
-     "none": 0.8398,
-     "bronze": 0.1181,
-     "silver": 0.0344,
-     "gold": 0.003,
-     "tb_free": 0.0047
+     "none": 0.83969,
+     "bronze": 0.11886,
+     "silver": 0.03459,
+     "gold": 0.00266,
+     "tb_free": 0.0042
     },
     "0.1": {
-     "none": 0.7847,
-     "bronze": 0.1583,
-     "silver": 0.0485,
-     "gold": 0.0035,
-     "tb_free": 0.005
+     "none": 0.78357,
+     "bronze": 0.15842,
+     "silver": 0.04804,
+     "gold": 0.00479,
+     "tb_free": 0.00518
     },
     "0.15": {
-     "none": 0.7129,
-     "bronze": 0.2011,
+     "none": 0.71466,
+     "bronze": 0.20051,
      "silver": 0.0709,
-     "gold": 0.008,
-     "tb_free": 0.0071
+     "gold": 0.00782,
+     "tb_free": 0.00611
     },
     "0.2": {
-     "none": 0.6336,
-     "bronze": 0.2451,
-     "silver": 0.1038,
-     "gold": 0.0113,
-     "tb_free": 0.0062
+     "none": 0.63434,
+     "bronze": 0.24852,
+     "silver": 0.09914,
+     "gold": 0.01094,
+     "tb_free": 0.00706
     },
     "0.25": {
-     "none": 0.553,
-     "bronze": 0.2817,
-     "silver": 0.1415,
-     "gold": 0.0159,
-     "tb_free": 0.0079
+     "none": 0.54645,
+     "bronze": 0.28469,
+     "silver": 0.1437,
+     "gold": 0.01744,
+     "tb_free": 0.00772
     },
     "0.3": {
-     "none": 0.4605,
-     "bronze": 0.3008,
-     "silver": 0.2018,
-     "gold": 0.026,
-     "tb_free": 0.0109
+     "none": 0.46282,
+     "bronze": 0.30175,
+     "silver": 0.20113,
+     "gold": 0.02539,
+     "tb_free": 0.00891
     },
     "0.35": {
-     "none": 0.3719,
-     "bronze": 0.3023,
-     "silver": 0.2768,
-     "gold": 0.0384,
-     "tb_free": 0.0106
+     "none": 0.37522,
+     "bronze": 0.29698,
+     "silver": 0.27938,
+     "gold": 0.03852,
+     "tb_free": 0.0099
     },
     "0.4": {
-     "none": 0.2978,
-     "bronze": 0.2641,
-     "silver": 0.367,
-     "gold": 0.0609,
-     "tb_free": 0.0102
+     "none": 0.29133,
+     "bronze": 0.26202,
+     "silver": 0.37445,
+     "gold": 0.06086,
+     "tb_free": 0.01134
     },
     "0.45": {
-     "none": 0.2197,
-     "bronze": 0.2021,
-     "silver": 0.4658,
-     "gold": 0.0986,
-     "tb_free": 0.0138
+     "none": 0.22071,
+     "bronze": 0.19875,
+     "silver": 0.46596,
+     "gold": 0.10084,
+     "tb_free": 0.01374
     },
     "0.5": {
-     "none": 0.1622,
-     "bronze": 0.1321,
-     "silver": 0.5186,
-     "gold": 0.1672,
-     "tb_free": 0.0199
+     "none": 0.16172,
+     "bronze": 0.13407,
+     "silver": 0.51852,
+     "gold": 0.16729,
+     "tb_free": 0.0184
     },
     "0.55": {
-     "none": 0.1115,
-     "bronze": 0.0734,
-     "silver": 0.4976,
-     "gold": 0.2885,
-     "tb_free": 0.029
+     "none": 0.1159,
+     "bronze": 0.07573,
+     "silver": 0.49666,
+     "gold": 0.28325,
+     "tb_free": 0.02846
     },
     "0.6": {
-     "none": 0.0784,
-     "bronze": 0.0432,
-     "silver": 0.3863,
-     "gold": 0.4435,
-     "tb_free": 0.0486
+     "none": 0.07564,
+     "bronze": 0.04007,
+     "silver": 0.3899,
+     "gold": 0.44365,
+     "tb_free": 0.05074
     },
     "0.65": {
-     "none": 0.0435,
-     "bronze": 0.0198,
-     "silver": 0.2411,
-     "gold": 0.6002,
-     "tb_free": 0.0954
+     "none": 0.04515,
+     "bronze": 0.01916,
+     "silver": 0.23111,
+     "gold": 0.61146,
+     "tb_free": 0.09312
     },
     "0.7": {
-     "none": 0.0262,
-     "bronze": 0.008,
-     "silver": 0.1033,
-     "gold": 0.6932,
-     "tb_free": 0.1693
+     "none": 0.02429,
+     "bronze": 0.00784,
+     "silver": 0.10468,
+     "gold": 0.69551,
+     "tb_free": 0.16768
     },
     "0.75": {
-     "none": 0.0132,
-     "bronze": 0.0028,
-     "silver": 0.0371,
-     "gold": 0.616,
-     "tb_free": 0.3309
+     "none": 0.01074,
+     "bronze": 0.00237,
+     "silver": 0.0362,
+     "gold": 0.62443,
+     "tb_free": 0.32626
     },
     "0.8": {
-     "none": 0.0031,
-     "bronze": 0.0003,
-     "silver": 0.0089,
-     "gold": 0.3594,
-     "tb_free": 0.6283
+     "none": 0.00407,
+     "bronze": 0.00054,
+     "silver": 0.00997,
+     "gold": 0.36266,
+     "tb_free": 0.62276
     },
     "0.85": {
-     "none": 0.001,
+     "none": 0.00099,
      "bronze": 0.0,
-     "silver": 0.0017,
-     "gold": 0.0864,
-     "tb_free": 0.9109
+     "silver": 0.0012,
+     "gold": 0.08604,
+     "tb_free": 0.91177
     },
     "0.9": {
-     "none": 0.0,
+     "none": 0.0001,
      "bronze": 0.0,
-     "silver": 0.0001,
-     "gold": 0.0079,
-     "tb_free": 0.992
+     "silver": 4e-05,
+     "gold": 0.00666,
+     "tb_free": 0.9932
     }
    },
    "base0.1_deff2.0_q0.6": {
     "0.0": {
-     "none": 0.8792,
-     "bronze": 0.0891,
-     "silver": 0.0271,
-     "gold": 0.002,
-     "tb_free": 0.0026
+     "none": 0.88076,
+     "bronze": 0.08928,
+     "silver": 0.02463,
+     "gold": 0.0023,
+     "tb_free": 0.00303
     },
     "0.05": {
-     "none": 0.8393,
-     "bronze": 0.1194,
-     "silver": 0.035,
-     "gold": 0.0027,
-     "tb_free": 0.0036
+     "none": 0.838,
+     "bronze": 0.1192,
+     "silver": 0.0357,
+     "gold": 0.0032,
+     "tb_free": 0.0039
     },
     "0.1": {
-     "none": 0.781,
-     "bronze": 0.1542,
-     "silver": 0.0556,
-     "gold": 0.0052,
-     "tb_free": 0.004
+     "none": 0.78347,
+     "bronze": 0.15423,
+     "silver": 0.05211,
+     "gold": 0.0051,
+     "tb_free": 0.00509
     },
     "0.15": {
-     "none": 0.7119,
-     "bronze": 0.1965,
-     "silver": 0.0802,
-     "gold": 0.0058,
-     "tb_free": 0.0056
+     "none": 0.7155,
+     "bronze": 0.19498,
+     "silver": 0.07573,
+     "gold": 0.00782,
+     "tb_free": 0.00597
     },
     "0.2": {
-     "none": 0.6432,
-     "bronze": 0.23,
-     "silver": 0.1076,
-     "gold": 0.0119,
-     "tb_free": 0.0073
+     "none": 0.64582,
+     "bronze": 0.22899,
+     "silver": 0.1072,
+     "gold": 0.01152,
+     "tb_free": 0.00647
     },
     "0.25": {
-     "none": 0.559,
-     "bronze": 0.2651,
-     "silver": 0.1487,
-     "gold": 0.0177,
-     "tb_free": 0.0095
+     "none": 0.56401,
+     "bronze": 0.25995,
+     "silver": 0.15049,
+     "gold": 0.01846,
+     "tb_free": 0.00709
     },
     "0.3": {
-     "none": 0.4774,
-     "bronze": 0.2836,
-     "silver": 0.2024,
-     "gold": 0.0286,
-     "tb_free": 0.008
+     "none": 0.47415,
+     "bronze": 0.28017,
+     "silver": 0.20939,
+     "gold": 0.02788,
+     "tb_free": 0.00841
     },
     "0.35": {
-     "none": 0.3894,
-     "bronze": 0.274,
-     "silver": 0.2799,
-     "gold": 0.0464,
-     "tb_free": 0.0103
+     "none": 0.38721,
+     "bronze": 0.27847,
+     "silver": 0.28191,
+     "gold": 0.04264,
+     "tb_free": 0.00977
     },
     "0.4": {
-     "none": 0.3073,
-     "bronze": 0.2481,
-     "silver": 0.3635,
-     "gold": 0.0692,
-     "tb_free": 0.0119
+     "none": 0.30635,
+     "bronze": 0.24792,
+     "silver": 0.36476,
+     "gold": 0.06905,
+     "tb_free": 0.01192
     },
     "0.45": {
-     "none": 0.2351,
-     "bronze": 0.2034,
-     "silver": 0.4361,
-     "gold": 0.1118,
-     "tb_free": 0.0136
+     "none": 0.23487,
+     "bronze": 0.19947,
+     "silver": 0.44032,
+     "gold": 0.11132,
+     "tb_free": 0.01402
     },
     "0.5": {
-     "none": 0.1727,
-     "bronze": 0.1405,
-     "silver": 0.4846,
-     "gold": 0.1844,
-     "tb_free": 0.0178
+     "none": 0.17106,
+     "bronze": 0.14294,
+     "silver": 0.48355,
+     "gold": 0.18391,
+     "tb_free": 0.01854
     },
     "0.55": {
-     "none": 0.1274,
-     "bronze": 0.0856,
-     "silver": 0.4539,
-     "gold": 0.3004,
-     "tb_free": 0.0327
+     "none": 0.11982,
+     "bronze": 0.08684,
+     "silver": 0.46462,
+     "gold": 0.29834,
+     "tb_free": 0.03038
     },
     "0.6": {
-     "none": 0.0781,
-     "bronze": 0.0468,
-     "silver": 0.3747,
-     "gold": 0.4511,
-     "tb_free": 0.0493
+     "none": 0.08083,
+     "bronze": 0.04664,
+     "silver": 0.3766,
+     "gold": 0.44518,
+     "tb_free": 0.05075
     },
     "0.65": {
-     "none": 0.0473,
-     "bronze": 0.0197,
-     "silver": 0.2498,
-     "gold": 0.5862,
-     "tb_free": 0.097
+     "none": 0.04916,
+     "bronze": 0.0211,
+     "silver": 0.23876,
+     "gold": 0.59767,
+     "tb_free": 0.09331
     },
     "0.7": {
-     "none": 0.0283,
-     "bronze": 0.0089,
-     "silver": 0.1165,
-     "gold": 0.67,
-     "tb_free": 0.1763
+     "none": 0.02646,
+     "bronze": 0.00845,
+     "silver": 0.1172,
+     "gold": 0.67347,
+     "tb_free": 0.17442
     },
     "0.75": {
-     "none": 0.0115,
-     "bronze": 0.0023,
-     "silver": 0.04,
-     "gold": 0.6094,
-     "tb_free": 0.3368
+     "none": 0.0129,
+     "bronze": 0.00279,
+     "silver": 0.04218,
+     "gold": 0.60491,
+     "tb_free": 0.33722
     },
     "0.8": {
-     "none": 0.0038,
-     "bronze": 0.0004,
-     "silver": 0.0094,
-     "gold": 0.3621,
-     "tb_free": 0.6243
+     "none": 0.00442,
+     "bronze": 0.00052,
+     "silver": 0.01082,
+     "gold": 0.36521,
+     "tb_free": 0.61903
     },
     "0.85": {
-     "none": 0.0013,
-     "bronze": 0.0,
-     "silver": 0.0011,
-     "gold": 0.0955,
-     "tb_free": 0.9021
+     "none": 0.00121,
+     "bronze": 2e-05,
+     "silver": 0.00129,
+     "gold": 0.09766,
+     "tb_free": 0.89982
     },
     "0.9": {
-     "none": 0.0001,
+     "none": 0.00012,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0074,
-     "tb_free": 0.9925
+     "silver": 2e-05,
+     "gold": 0.0078,
+     "tb_free": 0.99206
     }
    },
    "base0.1_deff2.0_q0.8": {
     "0.0": {
-     "none": 0.8775,
-     "bronze": 0.0909,
-     "silver": 0.0268,
-     "gold": 0.0021,
-     "tb_free": 0.0027
+     "none": 0.87864,
+     "bronze": 0.08964,
+     "silver": 0.02645,
+     "gold": 0.00245,
+     "tb_free": 0.00282
     },
     "0.05": {
-     "none": 0.8426,
-     "bronze": 0.1165,
-     "silver": 0.0349,
-     "gold": 0.0029,
-     "tb_free": 0.0031
+     "none": 0.83377,
+     "bronze": 0.12151,
+     "silver": 0.03677,
+     "gold": 0.00356,
+     "tb_free": 0.00439
     },
     "0.1": {
-     "none": 0.7784,
-     "bronze": 0.1585,
-     "silver": 0.0522,
-     "gold": 0.0053,
-     "tb_free": 0.0056
+     "none": 0.78098,
+     "bronze": 0.15865,
+     "silver": 0.05035,
+     "gold": 0.00536,
+     "tb_free": 0.00466
     },
     "0.15": {
-     "none": 0.7093,
-     "bronze": 0.2014,
-     "silver": 0.0764,
-     "gold": 0.0074,
-     "tb_free": 0.0055
+     "none": 0.70981,
+     "bronze": 0.20392,
+     "silver": 0.07204,
+     "gold": 0.00848,
+     "tb_free": 0.00575
     },
     "0.2": {
-     "none": 0.6382,
-     "bronze": 0.2422,
-     "silver": 0.1026,
-     "gold": 0.0101,
-     "tb_free": 0.0069
+     "none": 0.63469,
+     "bronze": 0.24386,
+     "silver": 0.10247,
+     "gold": 0.01234,
+     "tb_free": 0.00664
     },
     "0.25": {
-     "none": 0.545,
-     "bronze": 0.2808,
-     "silver": 0.1489,
-     "gold": 0.0178,
-     "tb_free": 0.0075
+     "none": 0.54655,
+     "bronze": 0.28141,
+     "silver": 0.14599,
+     "gold": 0.01805,
+     "tb_free": 0.008
     },
     "0.3": {
-     "none": 0.451,
-     "bronze": 0.304,
-     "silver": 0.2118,
-     "gold": 0.0256,
-     "tb_free": 0.0076
+     "none": 0.45778,
+     "bronze": 0.30293,
+     "silver": 0.20366,
+     "gold": 0.02702,
+     "tb_free": 0.00861
     },
     "0.35": {
-     "none": 0.3805,
-     "bronze": 0.2864,
-     "silver": 0.2809,
-     "gold": 0.044,
-     "tb_free": 0.0082
+     "none": 0.37143,
+     "bronze": 0.29503,
+     "silver": 0.2826,
+     "gold": 0.04125,
+     "tb_free": 0.00969
     },
     "0.4": {
-     "none": 0.2912,
-     "bronze": 0.2562,
-     "silver": 0.3758,
-     "gold": 0.0644,
-     "tb_free": 0.0124
+     "none": 0.29619,
+     "bronze": 0.25779,
+     "silver": 0.36972,
+     "gold": 0.06496,
+     "tb_free": 0.01134
     },
     "0.45": {
-     "none": 0.2319,
-     "bronze": 0.1945,
-     "silver": 0.4615,
-     "gold": 0.0984,
-     "tb_free": 0.0137
+     "none": 0.2282,
+     "bronze": 0.19681,
+     "silver": 0.4569,
+     "gold": 0.10427,
+     "tb_free": 0.01382
     },
     "0.5": {
-     "none": 0.1693,
-     "bronze": 0.1328,
-     "silver": 0.511,
-     "gold": 0.1686,
-     "tb_free": 0.0183
+     "none": 0.1689,
+     "bronze": 0.12986,
+     "silver": 0.50976,
+     "gold": 0.17305,
+     "tb_free": 0.01843
     },
     "0.55": {
-     "none": 0.1154,
-     "bronze": 0.0716,
-     "silver": 0.4987,
-     "gold": 0.2862,
-     "tb_free": 0.0281
+     "none": 0.11824,
+     "bronze": 0.07423,
+     "silver": 0.48878,
+     "gold": 0.2896,
+     "tb_free": 0.02915
     },
     "0.6": {
-     "none": 0.0835,
-     "bronze": 0.0363,
-     "silver": 0.3919,
-     "gold": 0.4372,
-     "tb_free": 0.0511
+     "none": 0.07851,
+     "bronze": 0.03864,
+     "silver": 0.38465,
+     "gold": 0.44553,
+     "tb_free": 0.05267
     },
     "0.65": {
-     "none": 0.0445,
-     "bronze": 0.0193,
-     "silver": 0.2311,
-     "gold": 0.61,
-     "tb_free": 0.0951
+     "none": 0.04983,
+     "bronze": 0.01916,
+     "silver": 0.22797,
+     "gold": 0.60936,
+     "tb_free": 0.09368
     },
     "0.7": {
-     "none": 0.0245,
-     "bronze": 0.0104,
-     "silver": 0.0963,
-     "gold": 0.6947,
-     "tb_free": 0.1741
+     "none": 0.02684,
+     "bronze": 0.00791,
+     "silver": 0.10223,
+     "gold": 0.6922,
+     "tb_free": 0.17082
     },
     "0.75": {
-     "none": 0.013,
-     "bronze": 0.0028,
-     "silver": 0.0374,
-     "gold": 0.6237,
-     "tb_free": 0.3231
+     "none": 0.01322,
+     "bronze": 0.00247,
+     "silver": 0.03598,
+     "gold": 0.61889,
+     "tb_free": 0.32944
     },
     "0.8": {
-     "none": 0.0045,
-     "bronze": 0.0004,
-     "silver": 0.0086,
-     "gold": 0.3541,
-     "tb_free": 0.6324
+     "none": 0.00482,
+     "bronze": 0.00051,
+     "silver": 0.01013,
+     "gold": 0.35769,
+     "tb_free": 0.62685
     },
     "0.85": {
-     "none": 0.001,
-     "bronze": 0.0002,
-     "silver": 0.0013,
-     "gold": 0.0833,
-     "tb_free": 0.9142
+     "none": 0.00127,
+     "bronze": 4e-05,
+     "silver": 0.00114,
+     "gold": 0.08577,
+     "tb_free": 0.91178
     },
     "0.9": {
-     "none": 0.0006,
+     "none": 0.00014,
      "bronze": 0.0,
-     "silver": 0.0002,
-     "gold": 0.0091,
-     "tb_free": 0.9901
+     "silver": 2e-05,
+     "gold": 0.00738,
+     "tb_free": 0.99246
     }
    },
    "base0.1_deff3.0_q0.6": {
     "0.0": {
-     "none": 0.8793,
-     "bronze": 0.0902,
-     "silver": 0.0251,
-     "gold": 0.0025,
-     "tb_free": 0.0029
+     "none": 0.87817,
+     "bronze": 0.08958,
+     "silver": 0.02643,
+     "gold": 0.00275,
+     "tb_free": 0.00307
     },
     "0.05": {
-     "none": 0.8293,
-     "bronze": 0.1209,
-     "silver": 0.0428,
-     "gold": 0.0031,
-     "tb_free": 0.0039
+     "none": 0.83386,
+     "bronze": 0.12017,
+     "silver": 0.0382,
+     "gold": 0.00389,
+     "tb_free": 0.00388
     },
     "0.1": {
-     "none": 0.7833,
-     "bronze": 0.1573,
-     "silver": 0.0499,
-     "gold": 0.0053,
-     "tb_free": 0.0042
+     "none": 0.78136,
+     "bronze": 0.15435,
+     "silver": 0.0542,
+     "gold": 0.00577,
+     "tb_free": 0.00432
     },
     "0.15": {
-     "none": 0.7137,
-     "bronze": 0.193,
-     "silver": 0.079,
-     "gold": 0.0084,
-     "tb_free": 0.0059
+     "none": 0.71458,
+     "bronze": 0.19241,
+     "silver": 0.0786,
+     "gold": 0.00907,
+     "tb_free": 0.00534
     },
     "0.2": {
-     "none": 0.6448,
-     "bronze": 0.2293,
-     "silver": 0.1066,
-     "gold": 0.0132,
-     "tb_free": 0.0061
+     "none": 0.63944,
+     "bronze": 0.23015,
+     "silver": 0.11051,
+     "gold": 0.01338,
+     "tb_free": 0.00652
     },
     "0.25": {
-     "none": 0.5604,
-     "bronze": 0.2567,
-     "silver": 0.1541,
-     "gold": 0.0203,
-     "tb_free": 0.0085
+     "none": 0.55891,
+     "bronze": 0.25903,
+     "silver": 0.15444,
+     "gold": 0.02028,
+     "tb_free": 0.00734
     },
     "0.3": {
-     "none": 0.4722,
-     "bronze": 0.284,
-     "silver": 0.2084,
-     "gold": 0.0274,
-     "tb_free": 0.008
+     "none": 0.47314,
+     "bronze": 0.27623,
+     "silver": 0.21238,
+     "gold": 0.02981,
+     "tb_free": 0.00844
     },
     "0.35": {
-     "none": 0.3877,
-     "bronze": 0.2723,
-     "silver": 0.2832,
-     "gold": 0.0472,
-     "tb_free": 0.0096
+     "none": 0.38774,
+     "bronze": 0.27169,
+     "silver": 0.28448,
+     "gold": 0.04615,
+     "tb_free": 0.00994
     },
     "0.4": {
-     "none": 0.3103,
-     "bronze": 0.2415,
-     "silver": 0.3666,
-     "gold": 0.0707,
-     "tb_free": 0.0109
+     "none": 0.31062,
+     "bronze": 0.24364,
+     "silver": 0.36481,
+     "gold": 0.06919,
+     "tb_free": 0.01174
     },
     "0.45": {
-     "none": 0.2372,
-     "bronze": 0.1932,
-     "silver": 0.4414,
-     "gold": 0.1157,
-     "tb_free": 0.0125
+     "none": 0.23633,
+     "bronze": 0.19633,
+     "silver": 0.43865,
+     "gold": 0.11447,
+     "tb_free": 0.01422
     },
     "0.5": {
-     "none": 0.1767,
-     "bronze": 0.1361,
-     "silver": 0.4782,
-     "gold": 0.1917,
-     "tb_free": 0.0173
+     "none": 0.17433,
+     "bronze": 0.13995,
+     "silver": 0.47909,
+     "gold": 0.1872,
+     "tb_free": 0.01943
     },
     "0.55": {
-     "none": 0.1274,
-     "bronze": 0.0877,
-     "silver": 0.4614,
-     "gold": 0.2939,
-     "tb_free": 0.0296
+     "none": 0.12425,
+     "bronze": 0.08559,
+     "silver": 0.46005,
+     "gold": 0.29839,
+     "tb_free": 0.03172
     },
     "0.6": {
-     "none": 0.0861,
-     "bronze": 0.0472,
-     "silver": 0.3728,
-     "gold": 0.4415,
-     "tb_free": 0.0524
+     "none": 0.08357,
+     "bronze": 0.04526,
+     "silver": 0.37079,
+     "gold": 0.44712,
+     "tb_free": 0.05326
     },
     "0.65": {
-     "none": 0.0515,
-     "bronze": 0.0195,
-     "silver": 0.2416,
-     "gold": 0.5934,
-     "tb_free": 0.094
+     "none": 0.05364,
+     "bronze": 0.022,
+     "silver": 0.2375,
+     "gold": 0.59185,
+     "tb_free": 0.09501
     },
     "0.7": {
-     "none": 0.0286,
-     "bronze": 0.009,
-     "silver": 0.1179,
-     "gold": 0.6721,
-     "tb_free": 0.1724
+     "none": 0.02971,
+     "bronze": 0.00828,
+     "silver": 0.11647,
+     "gold": 0.67126,
+     "tb_free": 0.17428
     },
     "0.75": {
-     "none": 0.0136,
-     "bronze": 0.0033,
-     "silver": 0.0419,
-     "gold": 0.6078,
-     "tb_free": 0.3334
+     "none": 0.01431,
+     "bronze": 0.00236,
+     "silver": 0.04154,
+     "gold": 0.60398,
+     "tb_free": 0.33781
     },
     "0.8": {
-     "none": 0.005,
-     "bronze": 0.0008,
-     "silver": 0.0131,
-     "gold": 0.36,
-     "tb_free": 0.6211
+     "none": 0.00558,
+     "bronze": 0.00035,
+     "silver": 0.01071,
+     "gold": 0.35999,
+     "tb_free": 0.62337
     },
     "0.85": {
-     "none": 0.0015,
-     "bronze": 0.0001,
+     "none": 0.0014,
+     "bronze": 5e-05,
      "silver": 0.0012,
-     "gold": 0.1015,
-     "tb_free": 0.8957
+     "gold": 0.09628,
+     "tb_free": 0.90107
     },
     "0.9": {
-     "none": 0.0004,
+     "none": 0.00012,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0068,
-     "tb_free": 0.9928
+     "silver": 3e-05,
+     "gold": 0.00748,
+     "tb_free": 0.99237
     }
    },
    "base0.1_deff3.0_q0.8": {
     "0.0": {
-     "none": 0.8755,
-     "bronze": 0.0928,
-     "silver": 0.026,
-     "gold": 0.0028,
-     "tb_free": 0.0029
+     "none": 0.87499,
+     "bronze": 0.09168,
+     "silver": 0.02749,
+     "gold": 0.00253,
+     "tb_free": 0.00331
     },
     "0.05": {
-     "none": 0.834,
-     "bronze": 0.1198,
-     "silver": 0.0385,
-     "gold": 0.0033,
-     "tb_free": 0.0044
+     "none": 0.83232,
+     "bronze": 0.12136,
+     "silver": 0.03834,
+     "gold": 0.00387,
+     "tb_free": 0.00411
     },
     "0.1": {
-     "none": 0.7835,
-     "bronze": 0.1535,
-     "silver": 0.0519,
-     "gold": 0.0056,
-     "tb_free": 0.0055
+     "none": 0.77645,
+     "bronze": 0.15887,
+     "silver": 0.05354,
+     "gold": 0.00605,
+     "tb_free": 0.00509
     },
     "0.15": {
-     "none": 0.7077,
-     "bronze": 0.2083,
-     "silver": 0.0699,
-     "gold": 0.0103,
-     "tb_free": 0.0038
+     "none": 0.70907,
+     "bronze": 0.20071,
+     "silver": 0.07605,
+     "gold": 0.00859,
+     "tb_free": 0.00558
     },
     "0.2": {
-     "none": 0.6269,
-     "bronze": 0.2495,
-     "silver": 0.1037,
-     "gold": 0.0137,
-     "tb_free": 0.0062
+     "none": 0.63113,
+     "bronze": 0.24361,
+     "silver": 0.10516,
+     "gold": 0.01325,
+     "tb_free": 0.00685
     },
     "0.25": {
-     "none": 0.5416,
-     "bronze": 0.2931,
-     "silver": 0.1402,
-     "gold": 0.0188,
-     "tb_free": 0.0063
+     "none": 0.54554,
+     "bronze": 0.27934,
+     "silver": 0.14828,
+     "gold": 0.01862,
+     "tb_free": 0.00822
     },
     "0.3": {
-     "none": 0.4619,
-     "bronze": 0.2976,
-     "silver": 0.2046,
-     "gold": 0.0276,
-     "tb_free": 0.0083
+     "none": 0.45979,
+     "bronze": 0.29768,
+     "silver": 0.20463,
+     "gold": 0.02908,
+     "tb_free": 0.00882
     },
     "0.35": {
-     "none": 0.3738,
-     "bronze": 0.2871,
-     "silver": 0.2845,
-     "gold": 0.0437,
-     "tb_free": 0.0109
+     "none": 0.37722,
+     "bronze": 0.28678,
+     "silver": 0.28171,
+     "gold": 0.04426,
+     "tb_free": 0.01003
     },
     "0.4": {
-     "none": 0.2987,
-     "bronze": 0.2515,
-     "silver": 0.3731,
-     "gold": 0.0648,
-     "tb_free": 0.0119
+     "none": 0.29483,
+     "bronze": 0.25139,
+     "silver": 0.37515,
+     "gold": 0.06758,
+     "tb_free": 0.01105
     },
     "0.45": {
-     "none": 0.2253,
-     "bronze": 0.1935,
-     "silver": 0.4631,
-     "gold": 0.1054,
-     "tb_free": 0.0127
+     "none": 0.23044,
+     "bronze": 0.18995,
+     "silver": 0.45992,
+     "gold": 0.10579,
+     "tb_free": 0.0139
     },
     "0.5": {
-     "none": 0.1685,
-     "bronze": 0.123,
-     "silver": 0.5103,
-     "gold": 0.1795,
-     "tb_free": 0.0187
+     "none": 0.17098,
+     "bronze": 0.12703,
+     "silver": 0.50633,
+     "gold": 0.17625,
+     "tb_free": 0.01941
     },
     "0.55": {
-     "none": 0.1196,
-     "bronze": 0.0737,
-     "silver": 0.4794,
-     "gold": 0.2959,
-     "tb_free": 0.0314
+     "none": 0.12203,
+     "bronze": 0.07343,
+     "silver": 0.48444,
+     "gold": 0.29119,
+     "tb_free": 0.02891
     },
     "0.6": {
-     "none": 0.0863,
-     "bronze": 0.0402,
-     "silver": 0.3728,
-     "gold": 0.4477,
-     "tb_free": 0.053
+     "none": 0.08291,
+     "bronze": 0.03821,
+     "silver": 0.37753,
+     "gold": 0.44756,
+     "tb_free": 0.05379
     },
     "0.65": {
-     "none": 0.054,
-     "bronze": 0.0185,
-     "silver": 0.225,
-     "gold": 0.6018,
-     "tb_free": 0.1007
+     "none": 0.05204,
+     "bronze": 0.01823,
+     "silver": 0.22627,
+     "gold": 0.60948,
+     "tb_free": 0.09398
     },
     "0.7": {
-     "none": 0.0309,
-     "bronze": 0.0087,
-     "silver": 0.1065,
-     "gold": 0.6847,
-     "tb_free": 0.1692
+     "none": 0.02927,
+     "bronze": 0.00821,
+     "silver": 0.10085,
+     "gold": 0.68785,
+     "tb_free": 0.17382
     },
     "0.75": {
-     "none": 0.013,
-     "bronze": 0.0027,
-     "silver": 0.0379,
-     "gold": 0.6202,
-     "tb_free": 0.3262
+     "none": 0.01406,
+     "bronze": 0.00249,
+     "silver": 0.03605,
+     "gold": 0.61255,
+     "tb_free": 0.33485
     },
     "0.8": {
-     "none": 0.0055,
-     "bronze": 0.0003,
-     "silver": 0.0088,
-     "gold": 0.3653,
-     "tb_free": 0.6201
+     "none": 0.0058,
+     "bronze": 0.00049,
+     "silver": 0.00982,
+     "gold": 0.35574,
+     "tb_free": 0.62815
     },
     "0.85": {
-     "none": 0.0012,
-     "bronze": 0.0001,
-     "silver": 0.0014,
-     "gold": 0.0867,
-     "tb_free": 0.9106
+     "none": 0.0015,
+     "bronze": 4e-05,
+     "silver": 0.00161,
+     "gold": 0.08558,
+     "tb_free": 0.91127
     },
     "0.9": {
-     "none": 0.0001,
+     "none": 0.00015,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0077,
-     "tb_free": 0.9922
+     "silver": 3e-05,
+     "gold": 0.00747,
+     "tb_free": 0.99235
     }
    },
    "base0.2_deff1.0_q0.6": {
     "0.0": {
-     "none": 0.8503,
-     "bronze": 0.1044,
-     "silver": 0.0389,
-     "gold": 0.0038,
-     "tb_free": 0.0026
+     "none": 0.84427,
+     "bronze": 0.10578,
+     "silver": 0.04251,
+     "gold": 0.00425,
+     "tb_free": 0.00319
     },
     "0.05": {
-     "none": 0.804,
-     "bronze": 0.1296,
-     "silver": 0.0573,
-     "gold": 0.0054,
-     "tb_free": 0.0037
+     "none": 0.80447,
+     "bronze": 0.12806,
+     "silver": 0.05781,
+     "gold": 0.00609,
+     "tb_free": 0.00357
     },
     "0.1": {
-     "none": 0.755,
-     "bronze": 0.157,
-     "silver": 0.0747,
-     "gold": 0.0096,
-     "tb_free": 0.0037
+     "none": 0.75553,
+     "bronze": 0.15468,
+     "silver": 0.07688,
+     "gold": 0.00873,
+     "tb_free": 0.00418
     },
     "0.15": {
-     "none": 0.6964,
-     "bronze": 0.1806,
-     "silver": 0.1033,
-     "gold": 0.0138,
-     "tb_free": 0.0059
+     "none": 0.69869,
+     "bronze": 0.18111,
+     "silver": 0.10149,
+     "gold": 0.01386,
+     "tb_free": 0.00485
     },
     "0.2": {
-     "none": 0.635,
-     "bronze": 0.2126,
-     "silver": 0.1286,
-     "gold": 0.0176,
-     "tb_free": 0.0062
+     "none": 0.63538,
+     "bronze": 0.20437,
+     "silver": 0.13459,
+     "gold": 0.01938,
+     "tb_free": 0.00628
     },
     "0.25": {
-     "none": 0.5604,
-     "bronze": 0.2251,
-     "silver": 0.1785,
-     "gold": 0.0284,
-     "tb_free": 0.0076
+     "none": 0.56462,
+     "bronze": 0.22222,
+     "silver": 0.17781,
+     "gold": 0.02801,
+     "tb_free": 0.00734
     },
     "0.3": {
-     "none": 0.4916,
-     "bronze": 0.2311,
-     "silver": 0.2298,
-     "gold": 0.0387,
-     "tb_free": 0.0088
+     "none": 0.48612,
+     "bronze": 0.23412,
+     "silver": 0.22876,
+     "gold": 0.04282,
+     "tb_free": 0.00818
     },
     "0.35": {
-     "none": 0.4168,
-     "bronze": 0.2323,
-     "silver": 0.2777,
-     "gold": 0.0634,
-     "tb_free": 0.0098
+     "none": 0.41261,
+     "bronze": 0.23244,
+     "silver": 0.27934,
+     "gold": 0.06614,
+     "tb_free": 0.00947
     },
     "0.4": {
-     "none": 0.3343,
-     "bronze": 0.2183,
-     "silver": 0.3445,
-     "gold": 0.0923,
-     "tb_free": 0.0106
+     "none": 0.3322,
+     "bronze": 0.21761,
+     "silver": 0.34231,
+     "gold": 0.09703,
+     "tb_free": 0.01085
     },
     "0.45": {
-     "none": 0.2669,
-     "bronze": 0.1833,
-     "silver": 0.3919,
-     "gold": 0.1439,
-     "tb_free": 0.014
+     "none": 0.26009,
+     "bronze": 0.18897,
+     "silver": 0.38796,
+     "gold": 0.14763,
+     "tb_free": 0.01535
     },
     "0.5": {
-     "none": 0.1937,
-     "bronze": 0.1487,
-     "silver": 0.4133,
-     "gold": 0.2231,
-     "tb_free": 0.0212
+     "none": 0.19398,
+     "bronze": 0.15046,
+     "silver": 0.41354,
+     "gold": 0.22133,
+     "tb_free": 0.02069
     },
     "0.55": {
-     "none": 0.1273,
-     "bronze": 0.1048,
-     "silver": 0.4015,
-     "gold": 0.3338,
-     "tb_free": 0.0326
+     "none": 0.13593,
+     "bronze": 0.10633,
+     "silver": 0.40592,
+     "gold": 0.31688,
+     "tb_free": 0.03494
     },
     "0.6": {
-     "none": 0.0903,
-     "bronze": 0.0642,
-     "silver": 0.3539,
-     "gold": 0.4338,
-     "tb_free": 0.0578
+     "none": 0.09181,
+     "bronze": 0.06499,
+     "silver": 0.34841,
+     "gold": 0.43681,
+     "tb_free": 0.05798
     },
     "0.65": {
-     "none": 0.0582,
-     "bronze": 0.0323,
-     "silver": 0.2502,
-     "gold": 0.5514,
-     "tb_free": 0.1079
+     "none": 0.05548,
+     "bronze": 0.03213,
+     "silver": 0.25437,
+     "gold": 0.5513,
+     "tb_free": 0.10672
     },
     "0.7": {
-     "none": 0.0256,
-     "bronze": 0.0129,
-     "silver": 0.1456,
-     "gold": 0.6131,
-     "tb_free": 0.2028
+     "none": 0.02947,
+     "bronze": 0.01401,
+     "silver": 0.14528,
+     "gold": 0.61212,
+     "tb_free": 0.19912
     },
     "0.75": {
-     "none": 0.0127,
+     "none": 0.01418,
      "bronze": 0.0043,
-     "silver": 0.0599,
-     "gold": 0.556,
-     "tb_free": 0.3671
+     "silver": 0.06115,
+     "gold": 0.54929,
+     "tb_free": 0.37108
     },
     "0.8": {
-     "none": 0.0049,
-     "bronze": 0.0007,
-     "silver": 0.016,
-     "gold": 0.3505,
-     "tb_free": 0.6279
+     "none": 0.00538,
+     "bronze": 0.00092,
+     "silver": 0.01753,
+     "gold": 0.34995,
+     "tb_free": 0.62622
     },
     "0.85": {
-     "none": 0.0019,
-     "bronze": 0.0002,
-     "silver": 0.0017,
-     "gold": 0.1189,
-     "tb_free": 0.8773
+     "none": 0.00131,
+     "bronze": 0.0001,
+     "silver": 0.0025,
+     "gold": 0.11443,
+     "tb_free": 0.88166
     },
     "0.9": {
-     "none": 0.0,
-     "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0107,
-     "tb_free": 0.9893
+     "none": 0.00011,
+     "bronze": 1e-05,
+     "silver": 7e-05,
+     "gold": 0.01075,
+     "tb_free": 0.98906
     }
    },
    "base0.2_deff1.0_q0.8": {
     "0.0": {
-     "none": 0.843,
-     "bronze": 0.1053,
-     "silver": 0.0452,
-     "gold": 0.0046,
-     "tb_free": 0.0019
+     "none": 0.84139,
+     "bronze": 0.10936,
+     "silver": 0.04175,
+     "gold": 0.00444,
+     "tb_free": 0.00306
     },
     "0.05": {
-     "none": 0.7877,
-     "bronze": 0.1428,
-     "silver": 0.0589,
-     "gold": 0.0071,
-     "tb_free": 0.0035
+     "none": 0.80034,
+     "bronze": 0.13446,
+     "silver": 0.05531,
+     "gold": 0.00632,
+     "tb_free": 0.00357
     },
     "0.1": {
-     "none": 0.7556,
-     "bronze": 0.1551,
-     "silver": 0.0758,
-     "gold": 0.009,
-     "tb_free": 0.0045
+     "none": 0.75144,
+     "bronze": 0.15979,
+     "silver": 0.07492,
+     "gold": 0.00934,
+     "tb_free": 0.00451
     },
     "0.15": {
-     "none": 0.689,
-     "bronze": 0.1945,
-     "silver": 0.0963,
-     "gold": 0.0144,
-     "tb_free": 0.0058
+     "none": 0.68975,
+     "bronze": 0.19013,
+     "silver": 0.10173,
+     "gold": 0.01317,
+     "tb_free": 0.00522
     },
     "0.2": {
-     "none": 0.6233,
-     "bronze": 0.2177,
-     "silver": 0.1319,
-     "gold": 0.0212,
-     "tb_free": 0.0059
+     "none": 0.6272,
+     "bronze": 0.21533,
+     "silver": 0.13262,
+     "gold": 0.01865,
+     "tb_free": 0.0062
     },
     "0.25": {
-     "none": 0.5521,
-     "bronze": 0.2382,
-     "silver": 0.1764,
-     "gold": 0.0263,
-     "tb_free": 0.007
+     "none": 0.55416,
+     "bronze": 0.23561,
+     "silver": 0.17524,
+     "gold": 0.02759,
+     "tb_free": 0.0074
     },
     "0.3": {
-     "none": 0.4773,
-     "bronze": 0.243,
-     "silver": 0.229,
-     "gold": 0.0417,
-     "tb_free": 0.009
+     "none": 0.47767,
+     "bronze": 0.24612,
+     "silver": 0.22695,
+     "gold": 0.04071,
+     "tb_free": 0.00855
     },
     "0.35": {
-     "none": 0.398,
-     "bronze": 0.2447,
-     "silver": 0.2882,
-     "gold": 0.0592,
-     "tb_free": 0.0099
+     "none": 0.39884,
+     "bronze": 0.24318,
+     "silver": 0.28901,
+     "gold": 0.05948,
+     "tb_free": 0.00949
     },
     "0.4": {
-     "none": 0.3134,
-     "bronze": 0.2303,
-     "silver": 0.349,
-     "gold": 0.0965,
-     "tb_free": 0.0108
+     "none": 0.32323,
+     "bronze": 0.22164,
+     "silver": 0.34975,
+     "gold": 0.09352,
+     "tb_free": 0.01186
     },
     "0.45": {
-     "none": 0.2504,
-     "bronze": 0.1882,
-     "silver": 0.4032,
-     "gold": 0.1437,
-     "tb_free": 0.0145
+     "none": 0.25198,
+     "bronze": 0.19042,
+     "silver": 0.4035,
+     "gold": 0.1398,
+     "tb_free": 0.0143
     },
     "0.5": {
-     "none": 0.1857,
-     "bronze": 0.1474,
-     "silver": 0.4314,
-     "gold": 0.2145,
-     "tb_free": 0.021
+     "none": 0.18734,
+     "bronze": 0.14642,
+     "silver": 0.43039,
+     "gold": 0.21571,
+     "tb_free": 0.02014
     },
     "0.55": {
-     "none": 0.1351,
-     "bronze": 0.0941,
-     "silver": 0.4168,
-     "gold": 0.3214,
-     "tb_free": 0.0326
+     "none": 0.13523,
+     "bronze": 0.09834,
+     "silver": 0.41733,
+     "gold": 0.31628,
+     "tb_free": 0.03282
     },
     "0.6": {
-     "none": 0.085,
-     "bronze": 0.0572,
-     "silver": 0.3513,
-     "gold": 0.4494,
-     "tb_free": 0.0571
+     "none": 0.08888,
+     "bronze": 0.0581,
+     "silver": 0.35294,
+     "gold": 0.44269,
+     "tb_free": 0.05739
     },
     "0.65": {
-     "none": 0.0545,
-     "bronze": 0.0306,
-     "silver": 0.2523,
-     "gold": 0.5598,
-     "tb_free": 0.1028
+     "none": 0.05459,
+     "bronze": 0.02997,
+     "silver": 0.24826,
+     "gold": 0.56269,
+     "tb_free": 0.10449
     },
     "0.7": {
-     "none": 0.0304,
-     "bronze": 0.0114,
-     "silver": 0.1355,
-     "gold": 0.6235,
-     "tb_free": 0.1992
+     "none": 0.03005,
+     "bronze": 0.01233,
+     "silver": 0.13674,
+     "gold": 0.62331,
+     "tb_free": 0.19757
     },
     "0.75": {
-     "none": 0.0137,
-     "bronze": 0.0043,
-     "silver": 0.0541,
-     "gold": 0.5605,
-     "tb_free": 0.3674
+     "none": 0.01538,
+     "bronze": 0.00456,
+     "silver": 0.05534,
+     "gold": 0.56001,
+     "tb_free": 0.36471
     },
     "0.8": {
-     "none": 0.0054,
-     "bronze": 0.0011,
-     "silver": 0.018,
-     "gold": 0.3482,
-     "tb_free": 0.6273
+     "none": 0.00503,
+     "bronze": 0.00092,
+     "silver": 0.01562,
+     "gold": 0.34322,
+     "tb_free": 0.63521
     },
     "0.85": {
-     "none": 0.0013,
-     "bronze": 0.0,
-     "silver": 0.0032,
-     "gold": 0.106,
-     "tb_free": 0.8895
+     "none": 0.00142,
+     "bronze": 6e-05,
+     "silver": 0.00271,
+     "gold": 0.10799,
+     "tb_free": 0.88782
     },
     "0.9": {
-     "none": 0.0002,
+     "none": 0.00014,
      "bronze": 0.0,
      "silver": 0.0001,
-     "gold": 0.0095,
-     "tb_free": 0.9902
+     "gold": 0.01005,
+     "tb_free": 0.98971
     }
    },
    "base0.2_deff2.0_q0.6": {
     "0.0": {
-     "none": 0.844,
-     "bronze": 0.1018,
-     "silver": 0.0465,
-     "gold": 0.0041,
-     "tb_free": 0.0036
+     "none": 0.84298,
+     "bronze": 0.10559,
+     "silver": 0.04344,
+     "gold": 0.00472,
+     "tb_free": 0.00327
     },
     "0.05": {
-     "none": 0.8008,
-     "bronze": 0.1344,
-     "silver": 0.0555,
-     "gold": 0.0059,
-     "tb_free": 0.0034
-    },
-    "0.1": {
-     "none": 0.7583,
-     "bronze": 0.1535,
-     "silver": 0.0755,
-     "gold": 0.0094,
+     "none": 0.79988,
+     "bronze": 0.13037,
+     "silver": 0.05924,
+     "gold": 0.00721,
      "tb_free": 0.0033
     },
+    "0.1": {
+     "none": 0.75391,
+     "bronze": 0.15436,
+     "silver": 0.07791,
+     "gold": 0.00937,
+     "tb_free": 0.00445
+    },
     "0.15": {
-     "none": 0.694,
-     "bronze": 0.186,
-     "silver": 0.1008,
-     "gold": 0.0147,
-     "tb_free": 0.0045
+     "none": 0.69601,
+     "bronze": 0.18247,
+     "silver": 0.10244,
+     "gold": 0.01368,
+     "tb_free": 0.0054
     },
     "0.2": {
-     "none": 0.6391,
-     "bronze": 0.2041,
-     "silver": 0.1319,
-     "gold": 0.0184,
-     "tb_free": 0.0065
+     "none": 0.6342,
+     "bronze": 0.20196,
+     "silver": 0.13706,
+     "gold": 0.02067,
+     "tb_free": 0.00611
     },
     "0.25": {
-     "none": 0.5578,
-     "bronze": 0.2272,
-     "silver": 0.1771,
-     "gold": 0.0303,
-     "tb_free": 0.0076
+     "none": 0.56007,
+     "bronze": 0.22396,
+     "silver": 0.17764,
+     "gold": 0.03084,
+     "tb_free": 0.00749
     },
     "0.3": {
-     "none": 0.4855,
-     "bronze": 0.2363,
-     "silver": 0.2229,
-     "gold": 0.0465,
-     "tb_free": 0.0088
+     "none": 0.48762,
+     "bronze": 0.23086,
+     "silver": 0.22831,
+     "gold": 0.04481,
+     "tb_free": 0.0084
     },
     "0.35": {
-     "none": 0.4121,
-     "bronze": 0.2273,
-     "silver": 0.2888,
-     "gold": 0.0624,
-     "tb_free": 0.0094
+     "none": 0.41284,
+     "bronze": 0.23113,
+     "silver": 0.27925,
+     "gold": 0.06702,
+     "tb_free": 0.00976
     },
     "0.4": {
-     "none": 0.336,
-     "bronze": 0.215,
-     "silver": 0.3355,
-     "gold": 0.1009,
-     "tb_free": 0.0126
+     "none": 0.3364,
+     "bronze": 0.21861,
+     "silver": 0.33261,
+     "gold": 0.10048,
+     "tb_free": 0.0119
     },
     "0.45": {
-     "none": 0.2605,
-     "bronze": 0.1854,
-     "silver": 0.3826,
-     "gold": 0.1552,
-     "tb_free": 0.0163
+     "none": 0.26317,
+     "bronze": 0.18708,
+     "silver": 0.38346,
+     "gold": 0.15065,
+     "tb_free": 0.01564
     },
     "0.5": {
-     "none": 0.1976,
-     "bronze": 0.1462,
-     "silver": 0.4064,
-     "gold": 0.2286,
-     "tb_free": 0.0212
+     "none": 0.19397,
+     "bronze": 0.1501,
+     "silver": 0.41383,
+     "gold": 0.22149,
+     "tb_free": 0.02061
     },
     "0.55": {
-     "none": 0.1443,
-     "bronze": 0.0961,
-     "silver": 0.4032,
-     "gold": 0.3211,
-     "tb_free": 0.0353
+     "none": 0.14067,
+     "bronze": 0.10169,
+     "silver": 0.40198,
+     "gold": 0.32254,
+     "tb_free": 0.03312
     },
     "0.6": {
-     "none": 0.0974,
-     "bronze": 0.061,
-     "silver": 0.3418,
-     "gold": 0.4367,
-     "tb_free": 0.0631
+     "none": 0.09432,
+     "bronze": 0.06386,
+     "silver": 0.34615,
+     "gold": 0.43706,
+     "tb_free": 0.05861
     },
     "0.65": {
-     "none": 0.0564,
-     "bronze": 0.0318,
-     "silver": 0.2538,
-     "gold": 0.5525,
-     "tb_free": 0.1055
+     "none": 0.05856,
+     "bronze": 0.0323,
+     "silver": 0.25041,
+     "gold": 0.55008,
+     "tb_free": 0.10865
     },
     "0.7": {
-     "none": 0.036,
-     "bronze": 0.0142,
-     "silver": 0.1449,
-     "gold": 0.603,
-     "tb_free": 0.2019
+     "none": 0.03302,
+     "bronze": 0.01347,
+     "silver": 0.14499,
+     "gold": 0.60589,
+     "tb_free": 0.20263
     },
     "0.75": {
-     "none": 0.0156,
-     "bronze": 0.0041,
-     "silver": 0.0618,
-     "gold": 0.5518,
-     "tb_free": 0.3667
+     "none": 0.01589,
+     "bronze": 0.00467,
+     "silver": 0.05955,
+     "gold": 0.54638,
+     "tb_free": 0.37351
     },
     "0.8": {
-     "none": 0.0061,
-     "bronze": 0.0013,
-     "silver": 0.0152,
-     "gold": 0.3438,
-     "tb_free": 0.6336
+     "none": 0.00633,
+     "bronze": 0.00087,
+     "silver": 0.0181,
+     "gold": 0.34802,
+     "tb_free": 0.62668
     },
     "0.85": {
-     "none": 0.0015,
-     "bronze": 0.0003,
-     "silver": 0.0032,
-     "gold": 0.1103,
-     "tb_free": 0.8847
+     "none": 0.00171,
+     "bronze": 7e-05,
+     "silver": 0.00265,
+     "gold": 0.11409,
+     "tb_free": 0.88148
     },
     "0.9": {
-     "none": 0.0002,
+     "none": 0.00018,
      "bronze": 0.0,
-     "silver": 0.0001,
-     "gold": 0.0104,
-     "tb_free": 0.9893
+     "silver": 0.00011,
+     "gold": 0.01071,
+     "tb_free": 0.989
     }
    },
    "base0.2_deff2.0_q0.8": {
     "0.0": {
-     "none": 0.8355,
-     "bronze": 0.1126,
-     "silver": 0.0454,
-     "gold": 0.0034,
-     "tb_free": 0.0031
+     "none": 0.83994,
+     "bronze": 0.10968,
+     "silver": 0.04227,
+     "gold": 0.00508,
+     "tb_free": 0.00303
     },
     "0.05": {
-     "none": 0.8007,
-     "bronze": 0.1326,
-     "silver": 0.0556,
-     "gold": 0.0066,
-     "tb_free": 0.0045
+     "none": 0.79953,
+     "bronze": 0.1314,
+     "silver": 0.05837,
+     "gold": 0.00687,
+     "tb_free": 0.00383
     },
     "0.1": {
-     "none": 0.7515,
-     "bronze": 0.1539,
-     "silver": 0.0788,
-     "gold": 0.0111,
-     "tb_free": 0.0047
+     "none": 0.74642,
+     "bronze": 0.16269,
+     "silver": 0.07629,
+     "gold": 0.00987,
+     "tb_free": 0.00473
     },
     "0.15": {
-     "none": 0.6886,
-     "bronze": 0.1908,
-     "silver": 0.1011,
-     "gold": 0.0141,
-     "tb_free": 0.0054
+     "none": 0.69113,
+     "bronze": 0.18836,
+     "silver": 0.10061,
+     "gold": 0.01417,
+     "tb_free": 0.00573
     },
     "0.2": {
-     "none": 0.623,
-     "bronze": 0.2179,
-     "silver": 0.1323,
-     "gold": 0.0201,
-     "tb_free": 0.0067
+     "none": 0.62257,
+     "bronze": 0.21657,
+     "silver": 0.13426,
+     "gold": 0.02004,
+     "tb_free": 0.00656
     },
     "0.25": {
-     "none": 0.5516,
-     "bronze": 0.2254,
-     "silver": 0.188,
-     "gold": 0.0269,
-     "tb_free": 0.0081
+     "none": 0.55315,
+     "bronze": 0.23318,
+     "silver": 0.17713,
+     "gold": 0.02906,
+     "tb_free": 0.00748
     },
     "0.3": {
-     "none": 0.4676,
-     "bronze": 0.2417,
-     "silver": 0.2392,
-     "gold": 0.0414,
-     "tb_free": 0.0101
+     "none": 0.47796,
+     "bronze": 0.24166,
+     "silver": 0.22876,
+     "gold": 0.04274,
+     "tb_free": 0.00888
     },
     "0.35": {
-     "none": 0.4027,
-     "bronze": 0.2402,
-     "silver": 0.2849,
-     "gold": 0.0623,
-     "tb_free": 0.0099
+     "none": 0.39826,
+     "bronze": 0.24156,
+     "silver": 0.28686,
+     "gold": 0.06303,
+     "tb_free": 0.01029
     },
     "0.4": {
-     "none": 0.3266,
-     "bronze": 0.2251,
-     "silver": 0.3455,
-     "gold": 0.0912,
-     "tb_free": 0.0116
+     "none": 0.32235,
+     "bronze": 0.22089,
+     "silver": 0.34768,
+     "gold": 0.09654,
+     "tb_free": 0.01254
     },
     "0.45": {
-     "none": 0.2488,
-     "bronze": 0.1861,
-     "silver": 0.4026,
-     "gold": 0.1489,
-     "tb_free": 0.0136
+     "none": 0.25505,
+     "bronze": 0.1872,
+     "silver": 0.39707,
+     "gold": 0.14596,
+     "tb_free": 0.01472
     },
     "0.5": {
-     "none": 0.1876,
-     "bronze": 0.1365,
-     "silver": 0.441,
-     "gold": 0.2136,
-     "tb_free": 0.0213
+     "none": 0.18979,
+     "bronze": 0.14301,
+     "silver": 0.42934,
+     "gold": 0.21739,
+     "tb_free": 0.02047
     },
     "0.55": {
-     "none": 0.1275,
-     "bronze": 0.0975,
-     "silver": 0.4205,
-     "gold": 0.3211,
-     "tb_free": 0.0334
+     "none": 0.13678,
+     "bronze": 0.09704,
+     "silver": 0.41262,
+     "gold": 0.32082,
+     "tb_free": 0.03274
     },
     "0.6": {
-     "none": 0.0911,
-     "bronze": 0.0569,
-     "silver": 0.3539,
-     "gold": 0.4428,
-     "tb_free": 0.0553
+     "none": 0.09228,
+     "bronze": 0.05639,
+     "silver": 0.34923,
+     "gold": 0.44424,
+     "tb_free": 0.05786
     },
     "0.65": {
-     "none": 0.0536,
-     "bronze": 0.0275,
-     "silver": 0.2453,
-     "gold": 0.5647,
-     "tb_free": 0.1089
+     "none": 0.05796,
+     "bronze": 0.02817,
+     "silver": 0.24537,
+     "gold": 0.56129,
+     "tb_free": 0.10721
     },
     "0.7": {
-     "none": 0.0328,
-     "bronze": 0.0124,
-     "silver": 0.136,
-     "gold": 0.6208,
-     "tb_free": 0.198
+     "none": 0.03314,
+     "bronze": 0.01271,
+     "silver": 0.13387,
+     "gold": 0.621,
+     "tb_free": 0.19928
     },
     "0.75": {
-     "none": 0.0164,
-     "bronze": 0.0038,
-     "silver": 0.0523,
-     "gold": 0.5545,
-     "tb_free": 0.373
+     "none": 0.01563,
+     "bronze": 0.0041,
+     "silver": 0.0536,
+     "gold": 0.55254,
+     "tb_free": 0.37413
     },
     "0.8": {
-     "none": 0.0053,
-     "bronze": 0.0012,
-     "silver": 0.0155,
-     "gold": 0.3383,
-     "tb_free": 0.6397
+     "none": 0.0063,
+     "bronze": 0.00106,
+     "silver": 0.01531,
+     "gold": 0.34366,
+     "tb_free": 0.63367
     },
     "0.85": {
-     "none": 0.0021,
-     "bronze": 0.0001,
-     "silver": 0.0025,
-     "gold": 0.1064,
-     "tb_free": 0.8889
+     "none": 0.00145,
+     "bronze": 7e-05,
+     "silver": 0.00258,
+     "gold": 0.10492,
+     "tb_free": 0.89098
     },
     "0.9": {
-     "none": 0.0003,
+     "none": 0.00023,
      "bronze": 0.0,
-     "silver": 0.0,
-     "gold": 0.0102,
-     "tb_free": 0.9895
+     "silver": 0.00014,
+     "gold": 0.00997,
+     "tb_free": 0.98966
     }
    },
    "base0.2_deff3.0_q0.6": {
     "0.0": {
-     "none": 0.8408,
-     "bronze": 0.1083,
-     "silver": 0.0428,
-     "gold": 0.0042,
-     "tb_free": 0.0039
+     "none": 0.8422,
+     "bronze": 0.10513,
+     "silver": 0.04414,
+     "gold": 0.00547,
+     "tb_free": 0.00306
     },
     "0.05": {
-     "none": 0.8045,
-     "bronze": 0.1297,
-     "silver": 0.0556,
-     "gold": 0.0068,
-     "tb_free": 0.0034
+     "none": 0.79754,
+     "bronze": 0.13132,
+     "silver": 0.05982,
+     "gold": 0.00764,
+     "tb_free": 0.00368
     },
     "0.1": {
-     "none": 0.7424,
-     "bronze": 0.1604,
-     "silver": 0.0807,
-     "gold": 0.0119,
-     "tb_free": 0.0046
+     "none": 0.75343,
+     "bronze": 0.1527,
+     "silver": 0.07893,
+     "gold": 0.01036,
+     "tb_free": 0.00458
     },
     "0.15": {
-     "none": 0.701,
-     "bronze": 0.1753,
-     "silver": 0.1034,
-     "gold": 0.0153,
-     "tb_free": 0.005
+     "none": 0.69529,
+     "bronze": 0.17756,
+     "silver": 0.10714,
+     "gold": 0.01484,
+     "tb_free": 0.00517
     },
     "0.2": {
-     "none": 0.633,
-     "bronze": 0.1992,
-     "silver": 0.1399,
-     "gold": 0.0213,
-     "tb_free": 0.0066
+     "none": 0.63111,
+     "bronze": 0.20306,
+     "silver": 0.13772,
+     "gold": 0.02195,
+     "tb_free": 0.00616
     },
     "0.25": {
-     "none": 0.5621,
-     "bronze": 0.2167,
-     "silver": 0.1798,
-     "gold": 0.0341,
-     "tb_free": 0.0073
+     "none": 0.56232,
+     "bronze": 0.22201,
+     "silver": 0.17682,
+     "gold": 0.03214,
+     "tb_free": 0.00671
     },
     "0.3": {
-     "none": 0.4822,
-     "bronze": 0.2281,
-     "silver": 0.2343,
-     "gold": 0.047,
-     "tb_free": 0.0084
+     "none": 0.48709,
+     "bronze": 0.22805,
+     "silver": 0.23047,
+     "gold": 0.04623,
+     "tb_free": 0.00816
     },
     "0.35": {
-     "none": 0.403,
-     "bronze": 0.23,
-     "silver": 0.2842,
-     "gold": 0.0731,
-     "tb_free": 0.0097
+     "none": 0.41316,
+     "bronze": 0.22741,
+     "silver": 0.28038,
+     "gold": 0.06902,
+     "tb_free": 0.01003
     },
     "0.4": {
-     "none": 0.3368,
-     "bronze": 0.2097,
-     "silver": 0.3365,
-     "gold": 0.1062,
-     "tb_free": 0.0108
+     "none": 0.33674,
+     "bronze": 0.21428,
+     "silver": 0.33274,
+     "gold": 0.10386,
+     "tb_free": 0.01238
     },
     "0.45": {
-     "none": 0.2645,
-     "bronze": 0.1817,
-     "silver": 0.3874,
-     "gold": 0.1511,
-     "tb_free": 0.0153
+     "none": 0.26445,
+     "bronze": 0.184,
+     "silver": 0.38125,
+     "gold": 0.15482,
+     "tb_free": 0.01548
     },
     "0.5": {
-     "none": 0.2048,
-     "bronze": 0.1419,
-     "silver": 0.4008,
-     "gold": 0.2315,
-     "tb_free": 0.021
+     "none": 0.20046,
+     "bronze": 0.14628,
+     "silver": 0.40636,
+     "gold": 0.22555,
+     "tb_free": 0.02135
     },
     "0.55": {
-     "none": 0.1468,
-     "bronze": 0.1004,
-     "silver": 0.3985,
-     "gold": 0.3185,
-     "tb_free": 0.0358
+     "none": 0.143,
+     "bronze": 0.10127,
+     "silver": 0.3959,
+     "gold": 0.32584,
+     "tb_free": 0.03399
     },
     "0.6": {
-     "none": 0.1004,
-     "bronze": 0.0619,
-     "silver": 0.3382,
-     "gold": 0.437,
-     "tb_free": 0.0625
+     "none": 0.09802,
+     "bronze": 0.06203,
+     "silver": 0.34068,
+     "gold": 0.43934,
+     "tb_free": 0.05993
     },
     "0.65": {
-     "none": 0.0607,
-     "bronze": 0.0283,
-     "silver": 0.2482,
-     "gold": 0.5509,
-     "tb_free": 0.1119
+     "none": 0.0621,
+     "bronze": 0.03327,
+     "silver": 0.24369,
+     "gold": 0.54855,
+     "tb_free": 0.11239
     },
     "0.7": {
-     "none": 0.0347,
-     "bronze": 0.013,
-     "silver": 0.1399,
-     "gold": 0.6,
-     "tb_free": 0.2124
+     "none": 0.03428,
+     "bronze": 0.0142,
+     "silver": 0.14194,
+     "gold": 0.60591,
+     "tb_free": 0.20367
     },
     "0.75": {
-     "none": 0.0183,
-     "bronze": 0.0034,
-     "silver": 0.0594,
-     "gold": 0.5354,
-     "tb_free": 0.3835
+     "none": 0.01767,
+     "bronze": 0.00482,
+     "silver": 0.05972,
+     "gold": 0.54223,
+     "tb_free": 0.37556
     },
     "0.8": {
-     "none": 0.0069,
-     "bronze": 0.0016,
-     "silver": 0.017,
-     "gold": 0.3376,
-     "tb_free": 0.6369
+     "none": 0.00689,
+     "bronze": 0.00117,
+     "silver": 0.01744,
+     "gold": 0.34535,
+     "tb_free": 0.62915
     },
     "0.85": {
-     "none": 0.0018,
-     "bronze": 0.0002,
-     "silver": 0.0031,
-     "gold": 0.1149,
-     "tb_free": 0.88
-    },
-    "0.9": {
-     "none": 0.0005,
-     "bronze": 0.0,
-     "silver": 0.0002,
-     "gold": 0.0105,
-     "tb_free": 0.9888
-    }
-   },
-   "base0.2_deff3.0_q0.8": {
-    "0.0": {
-     "none": 0.8351,
-     "bronze": 0.1087,
-     "silver": 0.0478,
-     "gold": 0.0056,
-     "tb_free": 0.0028
-    },
-    "0.05": {
-     "none": 0.794,
-     "bronze": 0.1339,
-     "silver": 0.0602,
-     "gold": 0.0091,
-     "tb_free": 0.0028
-    },
-    "0.1": {
-     "none": 0.7464,
-     "bronze": 0.1566,
-     "silver": 0.0814,
-     "gold": 0.0102,
-     "tb_free": 0.0054
-    },
-    "0.15": {
-     "none": 0.6882,
-     "bronze": 0.1895,
-     "silver": 0.1034,
-     "gold": 0.0142,
-     "tb_free": 0.0047
-    },
-    "0.2": {
-     "none": 0.6194,
-     "bronze": 0.2118,
-     "silver": 0.1417,
-     "gold": 0.0203,
-     "tb_free": 0.0068
-    },
-    "0.25": {
-     "none": 0.5539,
-     "bronze": 0.2354,
-     "silver": 0.1723,
-     "gold": 0.0315,
-     "tb_free": 0.0069
-    },
-    "0.3": {
-     "none": 0.4802,
-     "bronze": 0.2422,
-     "silver": 0.2284,
-     "gold": 0.0404,
-     "tb_free": 0.0088
-    },
-    "0.35": {
-     "none": 0.3941,
-     "bronze": 0.239,
-     "silver": 0.288,
-     "gold": 0.0689,
-     "tb_free": 0.01
-    },
-    "0.4": {
-     "none": 0.3188,
-     "bronze": 0.2171,
-     "silver": 0.3537,
-     "gold": 0.098,
-     "tb_free": 0.0124
-    },
-    "0.45": {
-     "none": 0.2542,
-     "bronze": 0.1812,
-     "silver": 0.4012,
-     "gold": 0.1483,
-     "tb_free": 0.0151
-    },
-    "0.5": {
-     "none": 0.1917,
-     "bronze": 0.1383,
-     "silver": 0.418,
-     "gold": 0.2275,
-     "tb_free": 0.0245
-    },
-    "0.55": {
-     "none": 0.1473,
-     "bronze": 0.0964,
-     "silver": 0.4109,
-     "gold": 0.3107,
-     "tb_free": 0.0347
-    },
-    "0.6": {
-     "none": 0.0928,
-     "bronze": 0.0536,
-     "silver": 0.3477,
-     "gold": 0.443,
-     "tb_free": 0.0629
-    },
-    "0.65": {
-     "none": 0.0606,
-     "bronze": 0.0313,
-     "silver": 0.2451,
-     "gold": 0.5562,
-     "tb_free": 0.1068
-    },
-    "0.7": {
-     "none": 0.0394,
-     "bronze": 0.0094,
-     "silver": 0.1304,
-     "gold": 0.6214,
-     "tb_free": 0.1994
-    },
-    "0.75": {
-     "none": 0.0174,
-     "bronze": 0.0049,
-     "silver": 0.0537,
-     "gold": 0.5438,
-     "tb_free": 0.3802
-    },
-    "0.8": {
-     "none": 0.009,
-     "bronze": 0.0012,
-     "silver": 0.0153,
-     "gold": 0.3361,
-     "tb_free": 0.6384
-    },
-    "0.85": {
-     "none": 0.0029,
-     "bronze": 0.0001,
-     "silver": 0.0026,
-     "gold": 0.1008,
-     "tb_free": 0.8936
+     "none": 0.00199,
+     "bronze": 9e-05,
+     "silver": 0.0027,
+     "gold": 0.11484,
+     "tb_free": 0.88038
     },
     "0.9": {
      "none": 0.0002,
      "bronze": 0.0,
-     "silver": 0.0001,
-     "gold": 0.0092,
-     "tb_free": 0.9905
+     "silver": 0.00011,
+     "gold": 0.01063,
+     "tb_free": 0.98906
+    }
+   },
+   "base0.2_deff3.0_q0.8": {
+    "0.0": {
+     "none": 0.83847,
+     "bronze": 0.10942,
+     "silver": 0.04331,
+     "gold": 0.00552,
+     "tb_free": 0.00328
+    },
+    "0.05": {
+     "none": 0.79515,
+     "bronze": 0.13518,
+     "silver": 0.0585,
+     "gold": 0.00715,
+     "tb_free": 0.00402
+    },
+    "0.1": {
+     "none": 0.74559,
+     "bronze": 0.16067,
+     "silver": 0.07841,
+     "gold": 0.01061,
+     "tb_free": 0.00472
+    },
+    "0.15": {
+     "none": 0.68524,
+     "bronze": 0.19032,
+     "silver": 0.1043,
+     "gold": 0.01435,
+     "tb_free": 0.00579
+    },
+    "0.2": {
+     "none": 0.62153,
+     "bronze": 0.21335,
+     "silver": 0.13709,
+     "gold": 0.02154,
+     "tb_free": 0.00649
+    },
+    "0.25": {
+     "none": 0.55212,
+     "bronze": 0.23232,
+     "silver": 0.17816,
+     "gold": 0.02994,
+     "tb_free": 0.00746
+    },
+    "0.3": {
+     "none": 0.47695,
+     "bronze": 0.24186,
+     "silver": 0.22797,
+     "gold": 0.0449,
+     "tb_free": 0.00832
+    },
+    "0.35": {
+     "none": 0.40018,
+     "bronze": 0.23633,
+     "silver": 0.28598,
+     "gold": 0.06767,
+     "tb_free": 0.00984
+    },
+    "0.4": {
+     "none": 0.32502,
+     "bronze": 0.22127,
+     "silver": 0.34321,
+     "gold": 0.09835,
+     "tb_free": 0.01215
+    },
+    "0.45": {
+     "none": 0.25682,
+     "bronze": 0.18301,
+     "silver": 0.396,
+     "gold": 0.14873,
+     "tb_free": 0.01544
+    },
+    "0.5": {
+     "none": 0.19375,
+     "bronze": 0.14133,
+     "silver": 0.42289,
+     "gold": 0.22049,
+     "tb_free": 0.02154
+    },
+    "0.55": {
+     "none": 0.14071,
+     "bronze": 0.09469,
+     "silver": 0.40655,
+     "gold": 0.32324,
+     "tb_free": 0.03481
+    },
+    "0.6": {
+     "none": 0.09671,
+     "bronze": 0.05473,
+     "silver": 0.34407,
+     "gold": 0.44248,
+     "tb_free": 0.06201
+    },
+    "0.65": {
+     "none": 0.06151,
+     "bronze": 0.02861,
+     "silver": 0.23931,
+     "gold": 0.55987,
+     "tb_free": 0.1107
+    },
+    "0.7": {
+     "none": 0.03612,
+     "bronze": 0.01195,
+     "silver": 0.1322,
+     "gold": 0.61972,
+     "tb_free": 0.20001
+    },
+    "0.75": {
+     "none": 0.01778,
+     "bronze": 0.00417,
+     "silver": 0.05261,
+     "gold": 0.55281,
+     "tb_free": 0.37263
+    },
+    "0.8": {
+     "none": 0.00758,
+     "bronze": 0.00089,
+     "silver": 0.01564,
+     "gold": 0.33728,
+     "tb_free": 0.63861
+    },
+    "0.85": {
+     "none": 0.00203,
+     "bronze": 0.00012,
+     "silver": 0.00249,
+     "gold": 0.10511,
+     "tb_free": 0.89025
+    },
+    "0.9": {
+     "none": 0.00027,
+     "bronze": 0.0,
+     "silver": 0.00016,
+     "gold": 0.01092,
+     "tb_free": 0.98865
     }
    }
   },
@@ -2736,134 +2737,134 @@
    },
    "reported_share_2024": 0.171696,
    "grid": {
-    "handbook_inc25.0_exam20.0_det0.5": 0.0007,
-    "handbook_inc25.0_exam20.0_det0.7": 0.0007,
-    "handbook_inc25.0_exam20.0_det0.9": 0.0014,
-    "handbook_inc25.0_exam30.0_det0.5": 0.0045,
-    "handbook_inc25.0_exam30.0_det0.7": 0.0056,
-    "handbook_inc25.0_exam30.0_det0.9": 0.0057,
-    "handbook_inc25.0_exam50.0_det0.5": 0.2534,
-    "handbook_inc25.0_exam50.0_det0.7": 0.244,
-    "handbook_inc25.0_exam50.0_det0.9": 0.2515,
-    "handbook_inc25.0_exam70.0_det0.5": 0.8846,
-    "handbook_inc25.0_exam70.0_det0.7": 0.8775,
-    "handbook_inc25.0_exam70.0_det0.9": 0.8618,
-    "handbook_inc44.0_exam20.0_det0.5": 0.0011,
-    "handbook_inc44.0_exam20.0_det0.7": 0.0013,
-    "handbook_inc44.0_exam20.0_det0.9": 0.0005,
-    "handbook_inc44.0_exam30.0_det0.5": 0.0043,
-    "handbook_inc44.0_exam30.0_det0.7": 0.0041,
-    "handbook_inc44.0_exam30.0_det0.9": 0.0054,
-    "handbook_inc44.0_exam50.0_det0.5": 0.2509,
-    "handbook_inc44.0_exam50.0_det0.7": 0.2553,
-    "handbook_inc44.0_exam50.0_det0.9": 0.2347,
-    "handbook_inc44.0_exam70.0_det0.5": 0.8659,
-    "handbook_inc44.0_exam70.0_det0.7": 0.8474,
-    "handbook_inc44.0_exam70.0_det0.9": 0.835,
-    "handbook_inc100.0_exam20.0_det0.5": 0.0009,
-    "handbook_inc100.0_exam20.0_det0.7": 0.0004,
-    "handbook_inc100.0_exam20.0_det0.9": 0.001,
-    "handbook_inc100.0_exam30.0_det0.5": 0.0059,
-    "handbook_inc100.0_exam30.0_det0.7": 0.0057,
-    "handbook_inc100.0_exam30.0_det0.9": 0.0053,
-    "handbook_inc100.0_exam50.0_det0.5": 0.2359,
-    "handbook_inc100.0_exam50.0_det0.7": 0.2179,
-    "handbook_inc100.0_exam50.0_det0.9": 0.2086,
-    "handbook_inc100.0_exam70.0_det0.5": 0.7972,
-    "handbook_inc100.0_exam70.0_det0.7": 0.7407,
-    "handbook_inc100.0_exam70.0_det0.9": 0.6797,
-    "handbook_inc187.0_exam20.0_det0.5": 0.0005,
-    "handbook_inc187.0_exam20.0_det0.7": 0.0004,
-    "handbook_inc187.0_exam20.0_det0.9": 0.0007,
-    "handbook_inc187.0_exam30.0_det0.5": 0.0046,
-    "handbook_inc187.0_exam30.0_det0.7": 0.0041,
-    "handbook_inc187.0_exam30.0_det0.9": 0.0038,
-    "handbook_inc187.0_exam50.0_det0.5": 0.204,
-    "handbook_inc187.0_exam50.0_det0.7": 0.1792,
-    "handbook_inc187.0_exam50.0_det0.9": 0.1427,
-    "handbook_inc187.0_exam70.0_det0.5": 0.6623,
-    "handbook_inc187.0_exam70.0_det0.7": 0.5307,
-    "handbook_inc187.0_exam70.0_det0.9": 0.4081,
-    "handbook_inc300.0_exam20.0_det0.5": 0.001,
-    "handbook_inc300.0_exam20.0_det0.7": 0.0007,
-    "handbook_inc300.0_exam20.0_det0.9": 0.0008,
-    "handbook_inc300.0_exam30.0_det0.5": 0.0033,
-    "handbook_inc300.0_exam30.0_det0.7": 0.004,
-    "handbook_inc300.0_exam30.0_det0.9": 0.0038,
-    "handbook_inc300.0_exam50.0_det0.5": 0.159,
-    "handbook_inc300.0_exam50.0_det0.7": 0.111,
-    "handbook_inc300.0_exam50.0_det0.9": 0.0744,
-    "handbook_inc300.0_exam70.0_det0.5": 0.4623,
-    "handbook_inc300.0_exam70.0_det0.7": 0.2793,
-    "handbook_inc300.0_exam70.0_det0.9": 0.1672,
-    "alternative_inc25.0_exam20.0_det0.5": 0.0182,
-    "alternative_inc25.0_exam20.0_det0.7": 0.0192,
-    "alternative_inc25.0_exam20.0_det0.9": 0.0169,
-    "alternative_inc25.0_exam30.0_det0.5": 0.2489,
-    "alternative_inc25.0_exam30.0_det0.7": 0.2307,
-    "alternative_inc25.0_exam30.0_det0.9": 0.2289,
-    "alternative_inc25.0_exam50.0_det0.5": 0.8721,
-    "alternative_inc25.0_exam50.0_det0.7": 0.833,
-    "alternative_inc25.0_exam50.0_det0.9": 0.8073,
-    "alternative_inc25.0_exam70.0_det0.5": 0.909,
-    "alternative_inc25.0_exam70.0_det0.7": 0.8826,
-    "alternative_inc25.0_exam70.0_det0.9": 0.8487,
-    "alternative_inc44.0_exam20.0_det0.5": 0.0164,
-    "alternative_inc44.0_exam20.0_det0.7": 0.0153,
-    "alternative_inc44.0_exam20.0_det0.9": 0.0169,
-    "alternative_inc44.0_exam30.0_det0.5": 0.2335,
-    "alternative_inc44.0_exam30.0_det0.7": 0.2186,
-    "alternative_inc44.0_exam30.0_det0.9": 0.203,
-    "alternative_inc44.0_exam50.0_det0.5": 0.8127,
-    "alternative_inc44.0_exam50.0_det0.7": 0.7561,
-    "alternative_inc44.0_exam50.0_det0.9": 0.6931,
-    "alternative_inc44.0_exam70.0_det0.5": 0.8534,
-    "alternative_inc44.0_exam70.0_det0.7": 0.7871,
-    "alternative_inc44.0_exam70.0_det0.9": 0.7302,
-    "alternative_inc100.0_exam20.0_det0.5": 0.0148,
-    "alternative_inc100.0_exam20.0_det0.7": 0.0166,
-    "alternative_inc100.0_exam20.0_det0.9": 0.0113,
-    "alternative_inc100.0_exam30.0_det0.5": 0.1895,
-    "alternative_inc100.0_exam30.0_det0.7": 0.1644,
-    "alternative_inc100.0_exam30.0_det0.9": 0.1342,
-    "alternative_inc100.0_exam50.0_det0.5": 0.6329,
-    "alternative_inc100.0_exam50.0_det0.7": 0.5009,
-    "alternative_inc100.0_exam50.0_det0.9": 0.4007,
-    "alternative_inc100.0_exam70.0_det0.5": 0.6702,
-    "alternative_inc100.0_exam70.0_det0.7": 0.5364,
-    "alternative_inc100.0_exam70.0_det0.9": 0.4333,
-    "alternative_inc187.0_exam20.0_det0.5": 0.013,
-    "alternative_inc187.0_exam20.0_det0.7": 0.0119,
-    "alternative_inc187.0_exam20.0_det0.9": 0.0115,
-    "alternative_inc187.0_exam30.0_det0.5": 0.1358,
-    "alternative_inc187.0_exam30.0_det0.7": 0.0902,
-    "alternative_inc187.0_exam30.0_det0.9": 0.0714,
-    "alternative_inc187.0_exam50.0_det0.5": 0.3851,
-    "alternative_inc187.0_exam50.0_det0.7": 0.2507,
-    "alternative_inc187.0_exam50.0_det0.9": 0.1715,
-    "alternative_inc187.0_exam70.0_det0.5": 0.402,
-    "alternative_inc187.0_exam70.0_det0.7": 0.2592,
-    "alternative_inc187.0_exam70.0_det0.9": 0.1919,
-    "alternative_inc300.0_exam20.0_det0.5": 0.0119,
-    "alternative_inc300.0_exam20.0_det0.7": 0.0092,
-    "alternative_inc300.0_exam20.0_det0.9": 0.0079,
-    "alternative_inc300.0_exam30.0_det0.5": 0.0804,
-    "alternative_inc300.0_exam30.0_det0.7": 0.0534,
-    "alternative_inc300.0_exam30.0_det0.9": 0.0375,
-    "alternative_inc300.0_exam50.0_det0.5": 0.2069,
-    "alternative_inc300.0_exam50.0_det0.7": 0.1277,
-    "alternative_inc300.0_exam50.0_det0.9": 0.0847,
-    "alternative_inc300.0_exam70.0_det0.5": 0.2254,
-    "alternative_inc300.0_exam70.0_det0.7": 0.1301,
-    "alternative_inc300.0_exam70.0_det0.9": 0.0913
+    "handbook_inc25.0_exam20.0_det0.5": 0.00074,
+    "handbook_inc25.0_exam20.0_det0.7": 0.00072,
+    "handbook_inc25.0_exam20.0_det0.9": 0.00076,
+    "handbook_inc25.0_exam30.0_det0.5": 0.00499,
+    "handbook_inc25.0_exam30.0_det0.7": 0.00568,
+    "handbook_inc25.0_exam30.0_det0.9": 0.00523,
+    "handbook_inc25.0_exam50.0_det0.5": 0.25897,
+    "handbook_inc25.0_exam50.0_det0.7": 0.2536,
+    "handbook_inc25.0_exam50.0_det0.9": 0.24996,
+    "handbook_inc25.0_exam70.0_det0.5": 0.88646,
+    "handbook_inc25.0_exam70.0_det0.7": 0.87465,
+    "handbook_inc25.0_exam70.0_det0.9": 0.86407,
+    "handbook_inc44.0_exam20.0_det0.5": 0.00076,
+    "handbook_inc44.0_exam20.0_det0.7": 0.00085,
+    "handbook_inc44.0_exam20.0_det0.9": 0.00079,
+    "handbook_inc44.0_exam30.0_det0.5": 0.00482,
+    "handbook_inc44.0_exam30.0_det0.7": 0.00523,
+    "handbook_inc44.0_exam30.0_det0.9": 0.00504,
+    "handbook_inc44.0_exam50.0_det0.5": 0.25218,
+    "handbook_inc44.0_exam50.0_det0.7": 0.24943,
+    "handbook_inc44.0_exam50.0_det0.9": 0.24252,
+    "handbook_inc44.0_exam70.0_det0.5": 0.86445,
+    "handbook_inc44.0_exam70.0_det0.7": 0.84447,
+    "handbook_inc44.0_exam70.0_det0.9": 0.82608,
+    "handbook_inc100.0_exam20.0_det0.5": 0.00071,
+    "handbook_inc100.0_exam20.0_det0.7": 0.00066,
+    "handbook_inc100.0_exam20.0_det0.9": 0.0008,
+    "handbook_inc100.0_exam30.0_det0.5": 0.00508,
+    "handbook_inc100.0_exam30.0_det0.7": 0.00515,
+    "handbook_inc100.0_exam30.0_det0.9": 0.00451,
+    "handbook_inc100.0_exam50.0_det0.5": 0.2379,
+    "handbook_inc100.0_exam50.0_det0.7": 0.2237,
+    "handbook_inc100.0_exam50.0_det0.9": 0.21097,
+    "handbook_inc100.0_exam70.0_det0.5": 0.79671,
+    "handbook_inc100.0_exam70.0_det0.7": 0.73876,
+    "handbook_inc100.0_exam70.0_det0.9": 0.67493,
+    "handbook_inc187.0_exam20.0_det0.5": 0.00082,
+    "handbook_inc187.0_exam20.0_det0.7": 0.00055,
+    "handbook_inc187.0_exam20.0_det0.9": 0.00075,
+    "handbook_inc187.0_exam30.0_det0.5": 0.00455,
+    "handbook_inc187.0_exam30.0_det0.7": 0.00451,
+    "handbook_inc187.0_exam30.0_det0.9": 0.00393,
+    "handbook_inc187.0_exam50.0_det0.5": 0.2073,
+    "handbook_inc187.0_exam50.0_det0.7": 0.1756,
+    "handbook_inc187.0_exam50.0_det0.9": 0.14089,
+    "handbook_inc187.0_exam70.0_det0.5": 0.66369,
+    "handbook_inc187.0_exam70.0_det0.7": 0.53265,
+    "handbook_inc187.0_exam70.0_det0.9": 0.40076,
+    "handbook_inc300.0_exam20.0_det0.5": 0.00066,
+    "handbook_inc300.0_exam20.0_det0.7": 0.00064,
+    "handbook_inc300.0_exam20.0_det0.9": 0.00072,
+    "handbook_inc300.0_exam30.0_det0.5": 0.00448,
+    "handbook_inc300.0_exam30.0_det0.7": 0.00367,
+    "handbook_inc300.0_exam30.0_det0.9": 0.00337,
+    "handbook_inc300.0_exam50.0_det0.5": 0.15857,
+    "handbook_inc300.0_exam50.0_det0.7": 0.10645,
+    "handbook_inc300.0_exam50.0_det0.9": 0.06952,
+    "handbook_inc300.0_exam70.0_det0.5": 0.46082,
+    "handbook_inc300.0_exam70.0_det0.7": 0.28211,
+    "handbook_inc300.0_exam70.0_det0.9": 0.16849,
+    "alternative_inc25.0_exam20.0_det0.5": 0.01691,
+    "alternative_inc25.0_exam20.0_det0.7": 0.01634,
+    "alternative_inc25.0_exam20.0_det0.9": 0.01691,
+    "alternative_inc25.0_exam30.0_det0.5": 0.24232,
+    "alternative_inc25.0_exam30.0_det0.7": 0.238,
+    "alternative_inc25.0_exam30.0_det0.9": 0.23053,
+    "alternative_inc25.0_exam50.0_det0.5": 0.86722,
+    "alternative_inc25.0_exam50.0_det0.7": 0.83634,
+    "alternative_inc25.0_exam50.0_det0.9": 0.80652,
+    "alternative_inc25.0_exam70.0_det0.5": 0.91313,
+    "alternative_inc25.0_exam70.0_det0.7": 0.88195,
+    "alternative_inc25.0_exam70.0_det0.9": 0.84751,
+    "alternative_inc44.0_exam20.0_det0.5": 0.0162,
+    "alternative_inc44.0_exam20.0_det0.7": 0.01529,
+    "alternative_inc44.0_exam20.0_det0.9": 0.01527,
+    "alternative_inc44.0_exam30.0_det0.5": 0.22842,
+    "alternative_inc44.0_exam30.0_det0.7": 0.21752,
+    "alternative_inc44.0_exam30.0_det0.9": 0.20843,
+    "alternative_inc44.0_exam50.0_det0.5": 0.80798,
+    "alternative_inc44.0_exam50.0_det0.7": 0.75299,
+    "alternative_inc44.0_exam50.0_det0.9": 0.69762,
+    "alternative_inc44.0_exam70.0_det0.5": 0.85133,
+    "alternative_inc44.0_exam70.0_det0.7": 0.78996,
+    "alternative_inc44.0_exam70.0_det0.9": 0.7346,
+    "alternative_inc100.0_exam20.0_det0.5": 0.0152,
+    "alternative_inc100.0_exam20.0_det0.7": 0.01381,
+    "alternative_inc100.0_exam20.0_det0.9": 0.0133,
+    "alternative_inc100.0_exam30.0_det0.5": 0.19223,
+    "alternative_inc100.0_exam30.0_det0.7": 0.16456,
+    "alternative_inc100.0_exam30.0_det0.9": 0.13987,
+    "alternative_inc100.0_exam50.0_det0.5": 0.62908,
+    "alternative_inc100.0_exam50.0_det0.7": 0.50924,
+    "alternative_inc100.0_exam50.0_det0.9": 0.40477,
+    "alternative_inc100.0_exam70.0_det0.5": 0.66306,
+    "alternative_inc100.0_exam70.0_det0.7": 0.5357,
+    "alternative_inc100.0_exam70.0_det0.9": 0.42527,
+    "alternative_inc187.0_exam20.0_det0.5": 0.01263,
+    "alternative_inc187.0_exam20.0_det0.7": 0.01259,
+    "alternative_inc187.0_exam20.0_det0.9": 0.01057,
+    "alternative_inc187.0_exam30.0_det0.5": 0.13362,
+    "alternative_inc187.0_exam30.0_det0.7": 0.09514,
+    "alternative_inc187.0_exam30.0_det0.9": 0.0704,
+    "alternative_inc187.0_exam50.0_det0.5": 0.38728,
+    "alternative_inc187.0_exam50.0_det0.7": 0.25174,
+    "alternative_inc187.0_exam50.0_det0.9": 0.17269,
+    "alternative_inc187.0_exam70.0_det0.5": 0.40818,
+    "alternative_inc187.0_exam70.0_det0.7": 0.26581,
+    "alternative_inc187.0_exam70.0_det0.9": 0.1849,
+    "alternative_inc300.0_exam20.0_det0.5": 0.01115,
+    "alternative_inc300.0_exam20.0_det0.7": 0.00921,
+    "alternative_inc300.0_exam20.0_det0.9": 0.00848,
+    "alternative_inc300.0_exam30.0_det0.5": 0.08265,
+    "alternative_inc300.0_exam30.0_det0.7": 0.05249,
+    "alternative_inc300.0_exam30.0_det0.9": 0.0381,
+    "alternative_inc300.0_exam50.0_det0.5": 0.20749,
+    "alternative_inc300.0_exam50.0_det0.7": 0.12229,
+    "alternative_inc300.0_exam50.0_det0.9": 0.08393,
+    "alternative_inc300.0_exam70.0_det0.5": 0.21889,
+    "alternative_inc300.0_exam70.0_det0.7": 0.13399,
+    "alternative_inc300.0_exam70.0_det0.9": 0.0893
    },
    "expected_share_inc187_handbook": {
-    "min": 0.0004,
-    "max": 0.6623
+    "min": 0.00055,
+    "max": 0.66369
    },
    "expected_share_inc187_alternative": {
-    "min": 0.0115,
-    "max": 0.402
+    "min": 0.01057,
+    "max": 0.40818
    }
   },
   "lgd_jun2025": {
@@ -2874,165 +2875,165 @@
    },
    "reported_share_2024": 0.180618,
    "grid": {
-    "handbook_inc25.0_exam20.0_det0.5": 0.0003,
-    "handbook_inc25.0_exam20.0_det0.7": 0.0009,
-    "handbook_inc25.0_exam20.0_det0.9": 0.0006,
-    "handbook_inc25.0_exam30.0_det0.5": 0.0051,
-    "handbook_inc25.0_exam30.0_det0.7": 0.005,
-    "handbook_inc25.0_exam30.0_det0.9": 0.0044,
-    "handbook_inc25.0_exam50.0_det0.5": 0.2501,
-    "handbook_inc25.0_exam50.0_det0.7": 0.2439,
-    "handbook_inc25.0_exam50.0_det0.9": 0.2391,
-    "handbook_inc25.0_exam70.0_det0.5": 0.8828,
-    "handbook_inc25.0_exam70.0_det0.7": 0.8693,
-    "handbook_inc25.0_exam70.0_det0.9": 0.857,
-    "handbook_inc44.0_exam20.0_det0.5": 0.0006,
-    "handbook_inc44.0_exam20.0_det0.7": 0.0007,
-    "handbook_inc44.0_exam20.0_det0.9": 0.0012,
-    "handbook_inc44.0_exam30.0_det0.5": 0.004,
-    "handbook_inc44.0_exam30.0_det0.7": 0.0046,
-    "handbook_inc44.0_exam30.0_det0.9": 0.0057,
-    "handbook_inc44.0_exam50.0_det0.5": 0.2406,
-    "handbook_inc44.0_exam50.0_det0.7": 0.2314,
-    "handbook_inc44.0_exam50.0_det0.9": 0.2282,
-    "handbook_inc44.0_exam70.0_det0.5": 0.8634,
-    "handbook_inc44.0_exam70.0_det0.7": 0.8393,
-    "handbook_inc44.0_exam70.0_det0.9": 0.8165,
-    "handbook_inc100.0_exam20.0_det0.5": 0.0005,
-    "handbook_inc100.0_exam20.0_det0.7": 0.0006,
-    "handbook_inc100.0_exam20.0_det0.9": 0.0004,
-    "handbook_inc100.0_exam30.0_det0.5": 0.0039,
-    "handbook_inc100.0_exam30.0_det0.7": 0.0041,
-    "handbook_inc100.0_exam30.0_det0.9": 0.0047,
-    "handbook_inc100.0_exam50.0_det0.5": 0.2172,
-    "handbook_inc100.0_exam50.0_det0.7": 0.2102,
-    "handbook_inc100.0_exam50.0_det0.9": 0.1979,
-    "handbook_inc100.0_exam70.0_det0.5": 0.7893,
-    "handbook_inc100.0_exam70.0_det0.7": 0.73,
-    "handbook_inc100.0_exam70.0_det0.9": 0.6604,
-    "handbook_inc187.0_exam20.0_det0.5": 0.0012,
+    "handbook_inc25.0_exam20.0_det0.5": 0.00068,
+    "handbook_inc25.0_exam20.0_det0.7": 0.00057,
+    "handbook_inc25.0_exam20.0_det0.9": 0.00061,
+    "handbook_inc25.0_exam30.0_det0.5": 0.00441,
+    "handbook_inc25.0_exam30.0_det0.7": 0.00489,
+    "handbook_inc25.0_exam30.0_det0.9": 0.00475,
+    "handbook_inc25.0_exam50.0_det0.5": 0.24056,
+    "handbook_inc25.0_exam50.0_det0.7": 0.23978,
+    "handbook_inc25.0_exam50.0_det0.9": 0.23676,
+    "handbook_inc25.0_exam70.0_det0.5": 0.88105,
+    "handbook_inc25.0_exam70.0_det0.7": 0.86999,
+    "handbook_inc25.0_exam70.0_det0.9": 0.85892,
+    "handbook_inc44.0_exam20.0_det0.5": 0.0007,
+    "handbook_inc44.0_exam20.0_det0.7": 0.00076,
+    "handbook_inc44.0_exam20.0_det0.9": 0.00055,
+    "handbook_inc44.0_exam30.0_det0.5": 0.00433,
+    "handbook_inc44.0_exam30.0_det0.7": 0.00446,
+    "handbook_inc44.0_exam30.0_det0.9": 0.00442,
+    "handbook_inc44.0_exam50.0_det0.5": 0.23729,
+    "handbook_inc44.0_exam50.0_det0.7": 0.23309,
+    "handbook_inc44.0_exam50.0_det0.9": 0.22981,
+    "handbook_inc44.0_exam70.0_det0.5": 0.86014,
+    "handbook_inc44.0_exam70.0_det0.7": 0.83946,
+    "handbook_inc44.0_exam70.0_det0.9": 0.81799,
+    "handbook_inc100.0_exam20.0_det0.5": 0.00077,
+    "handbook_inc100.0_exam20.0_det0.7": 0.00069,
+    "handbook_inc100.0_exam20.0_det0.9": 0.00077,
+    "handbook_inc100.0_exam30.0_det0.5": 0.00435,
+    "handbook_inc100.0_exam30.0_det0.7": 0.00426,
+    "handbook_inc100.0_exam30.0_det0.9": 0.00414,
+    "handbook_inc100.0_exam50.0_det0.5": 0.22494,
+    "handbook_inc100.0_exam50.0_det0.7": 0.21159,
+    "handbook_inc100.0_exam50.0_det0.9": 0.19493,
+    "handbook_inc100.0_exam70.0_det0.5": 0.79079,
+    "handbook_inc100.0_exam70.0_det0.7": 0.73057,
+    "handbook_inc100.0_exam70.0_det0.9": 0.66123,
+    "handbook_inc187.0_exam20.0_det0.5": 0.00077,
     "handbook_inc187.0_exam20.0_det0.7": 0.0005,
-    "handbook_inc187.0_exam20.0_det0.9": 0.0002,
-    "handbook_inc187.0_exam30.0_det0.5": 0.0042,
-    "handbook_inc187.0_exam30.0_det0.7": 0.0038,
-    "handbook_inc187.0_exam30.0_det0.9": 0.0038,
-    "handbook_inc187.0_exam50.0_det0.5": 0.2005,
-    "handbook_inc187.0_exam50.0_det0.7": 0.1681,
-    "handbook_inc187.0_exam50.0_det0.9": 0.1258,
-    "handbook_inc187.0_exam70.0_det0.5": 0.6553,
-    "handbook_inc187.0_exam70.0_det0.7": 0.5257,
-    "handbook_inc187.0_exam70.0_det0.9": 0.3843,
-    "handbook_inc300.0_exam20.0_det0.5": 0.0007,
-    "handbook_inc300.0_exam20.0_det0.7": 0.001,
-    "handbook_inc300.0_exam20.0_det0.9": 0.001,
-    "handbook_inc300.0_exam30.0_det0.5": 0.0031,
-    "handbook_inc300.0_exam30.0_det0.7": 0.0037,
-    "handbook_inc300.0_exam30.0_det0.9": 0.0032,
-    "handbook_inc300.0_exam50.0_det0.5": 0.1494,
-    "handbook_inc300.0_exam50.0_det0.7": 0.099,
-    "handbook_inc300.0_exam50.0_det0.9": 0.059,
-    "handbook_inc300.0_exam70.0_det0.5": 0.4471,
-    "handbook_inc300.0_exam70.0_det0.7": 0.2652,
-    "handbook_inc300.0_exam70.0_det0.9": 0.1595,
-    "alternative_inc25.0_exam20.0_det0.5": 0.0136,
-    "alternative_inc25.0_exam20.0_det0.7": 0.0129,
-    "alternative_inc25.0_exam20.0_det0.9": 0.013,
-    "alternative_inc25.0_exam30.0_det0.5": 0.2308,
-    "alternative_inc25.0_exam30.0_det0.7": 0.223,
-    "alternative_inc25.0_exam30.0_det0.9": 0.2221,
-    "alternative_inc25.0_exam50.0_det0.5": 0.856,
-    "alternative_inc25.0_exam50.0_det0.7": 0.8259,
-    "alternative_inc25.0_exam50.0_det0.9": 0.7967,
-    "alternative_inc25.0_exam70.0_det0.5": 0.9059,
-    "alternative_inc25.0_exam70.0_det0.7": 0.8778,
-    "alternative_inc25.0_exam70.0_det0.9": 0.8417,
-    "alternative_inc44.0_exam20.0_det0.5": 0.0154,
-    "alternative_inc44.0_exam20.0_det0.7": 0.0135,
-    "alternative_inc44.0_exam20.0_det0.9": 0.0141,
-    "alternative_inc44.0_exam30.0_det0.5": 0.2136,
-    "alternative_inc44.0_exam30.0_det0.7": 0.2035,
-    "alternative_inc44.0_exam30.0_det0.9": 0.1898,
-    "alternative_inc44.0_exam50.0_det0.5": 0.8001,
-    "alternative_inc44.0_exam50.0_det0.7": 0.7332,
-    "alternative_inc44.0_exam50.0_det0.9": 0.6858,
-    "alternative_inc44.0_exam70.0_det0.5": 0.8435,
-    "alternative_inc44.0_exam70.0_det0.7": 0.7867,
-    "alternative_inc44.0_exam70.0_det0.9": 0.7228,
-    "alternative_inc100.0_exam20.0_det0.5": 0.0127,
-    "alternative_inc100.0_exam20.0_det0.7": 0.0118,
-    "alternative_inc100.0_exam20.0_det0.9": 0.0129,
-    "alternative_inc100.0_exam30.0_det0.5": 0.1834,
-    "alternative_inc100.0_exam30.0_det0.7": 0.1557,
-    "alternative_inc100.0_exam30.0_det0.9": 0.1252,
-    "alternative_inc100.0_exam50.0_det0.5": 0.6127,
-    "alternative_inc100.0_exam50.0_det0.7": 0.4943,
-    "alternative_inc100.0_exam50.0_det0.9": 0.389,
-    "alternative_inc100.0_exam70.0_det0.5": 0.65,
-    "alternative_inc100.0_exam70.0_det0.7": 0.5169,
-    "alternative_inc100.0_exam70.0_det0.9": 0.4048,
-    "alternative_inc187.0_exam20.0_det0.5": 0.0122,
-    "alternative_inc187.0_exam20.0_det0.7": 0.0101,
-    "alternative_inc187.0_exam20.0_det0.9": 0.0098,
-    "alternative_inc187.0_exam30.0_det0.5": 0.1272,
-    "alternative_inc187.0_exam30.0_det0.7": 0.0853,
-    "alternative_inc187.0_exam30.0_det0.9": 0.0605,
-    "alternative_inc187.0_exam50.0_det0.5": 0.3751,
-    "alternative_inc187.0_exam50.0_det0.7": 0.238,
-    "alternative_inc187.0_exam50.0_det0.9": 0.1619,
-    "alternative_inc187.0_exam70.0_det0.5": 0.3919,
-    "alternative_inc187.0_exam70.0_det0.7": 0.2553,
-    "alternative_inc187.0_exam70.0_det0.9": 0.1747,
-    "alternative_inc300.0_exam20.0_det0.5": 0.0082,
-    "alternative_inc300.0_exam20.0_det0.7": 0.0091,
-    "alternative_inc300.0_exam20.0_det0.9": 0.0064,
-    "alternative_inc300.0_exam30.0_det0.5": 0.0728,
-    "alternative_inc300.0_exam30.0_det0.7": 0.0449,
-    "alternative_inc300.0_exam30.0_det0.9": 0.0344,
-    "alternative_inc300.0_exam50.0_det0.5": 0.1975,
-    "alternative_inc300.0_exam50.0_det0.7": 0.1135,
-    "alternative_inc300.0_exam50.0_det0.9": 0.0765,
-    "alternative_inc300.0_exam70.0_det0.5": 0.2086,
-    "alternative_inc300.0_exam70.0_det0.7": 0.1233,
-    "alternative_inc300.0_exam70.0_det0.9": 0.0838
+    "handbook_inc187.0_exam20.0_det0.9": 0.00078,
+    "handbook_inc187.0_exam30.0_det0.5": 0.00423,
+    "handbook_inc187.0_exam30.0_det0.7": 0.00421,
+    "handbook_inc187.0_exam30.0_det0.9": 0.00352,
+    "handbook_inc187.0_exam50.0_det0.5": 0.19442,
+    "handbook_inc187.0_exam50.0_det0.7": 0.16274,
+    "handbook_inc187.0_exam50.0_det0.9": 0.13046,
+    "handbook_inc187.0_exam70.0_det0.5": 0.65441,
+    "handbook_inc187.0_exam70.0_det0.7": 0.51745,
+    "handbook_inc187.0_exam70.0_det0.9": 0.38616,
+    "handbook_inc300.0_exam20.0_det0.5": 0.00055,
+    "handbook_inc300.0_exam20.0_det0.7": 0.00054,
+    "handbook_inc300.0_exam20.0_det0.9": 0.00038,
+    "handbook_inc300.0_exam30.0_det0.5": 0.0039,
+    "handbook_inc300.0_exam30.0_det0.7": 0.00346,
+    "handbook_inc300.0_exam30.0_det0.9": 0.00313,
+    "handbook_inc300.0_exam50.0_det0.5": 0.14342,
+    "handbook_inc300.0_exam50.0_det0.7": 0.09703,
+    "handbook_inc300.0_exam50.0_det0.9": 0.06456,
+    "handbook_inc300.0_exam70.0_det0.5": 0.44802,
+    "handbook_inc300.0_exam70.0_det0.7": 0.26573,
+    "handbook_inc300.0_exam70.0_det0.9": 0.15687,
+    "alternative_inc25.0_exam20.0_det0.5": 0.0154,
+    "alternative_inc25.0_exam20.0_det0.7": 0.01462,
+    "alternative_inc25.0_exam20.0_det0.9": 0.01442,
+    "alternative_inc25.0_exam30.0_det0.5": 0.23238,
+    "alternative_inc25.0_exam30.0_det0.7": 0.22351,
+    "alternative_inc25.0_exam30.0_det0.9": 0.21517,
+    "alternative_inc25.0_exam50.0_det0.5": 0.86027,
+    "alternative_inc25.0_exam50.0_det0.7": 0.83086,
+    "alternative_inc25.0_exam50.0_det0.9": 0.7996,
+    "alternative_inc25.0_exam70.0_det0.5": 0.90826,
+    "alternative_inc25.0_exam70.0_det0.7": 0.87397,
+    "alternative_inc25.0_exam70.0_det0.9": 0.83974,
+    "alternative_inc44.0_exam20.0_det0.5": 0.01452,
+    "alternative_inc44.0_exam20.0_det0.7": 0.01394,
+    "alternative_inc44.0_exam20.0_det0.9": 0.01378,
+    "alternative_inc44.0_exam30.0_det0.5": 0.21924,
+    "alternative_inc44.0_exam30.0_det0.7": 0.20695,
+    "alternative_inc44.0_exam30.0_det0.9": 0.19454,
+    "alternative_inc44.0_exam50.0_det0.5": 0.80056,
+    "alternative_inc44.0_exam50.0_det0.7": 0.74094,
+    "alternative_inc44.0_exam50.0_det0.9": 0.68723,
+    "alternative_inc44.0_exam70.0_det0.5": 0.8453,
+    "alternative_inc44.0_exam70.0_det0.7": 0.78559,
+    "alternative_inc44.0_exam70.0_det0.9": 0.72184,
+    "alternative_inc100.0_exam20.0_det0.5": 0.01392,
+    "alternative_inc100.0_exam20.0_det0.7": 0.01327,
+    "alternative_inc100.0_exam20.0_det0.9": 0.0114,
+    "alternative_inc100.0_exam30.0_det0.5": 0.17881,
+    "alternative_inc100.0_exam30.0_det0.7": 0.15469,
+    "alternative_inc100.0_exam30.0_det0.9": 0.12574,
+    "alternative_inc100.0_exam50.0_det0.5": 0.61881,
+    "alternative_inc100.0_exam50.0_det0.7": 0.49391,
+    "alternative_inc100.0_exam50.0_det0.9": 0.38755,
+    "alternative_inc100.0_exam70.0_det0.5": 0.64973,
+    "alternative_inc100.0_exam70.0_det0.7": 0.52163,
+    "alternative_inc100.0_exam70.0_det0.9": 0.41001,
+    "alternative_inc187.0_exam20.0_det0.5": 0.01212,
+    "alternative_inc187.0_exam20.0_det0.7": 0.01059,
+    "alternative_inc187.0_exam20.0_det0.9": 0.00976,
+    "alternative_inc187.0_exam30.0_det0.5": 0.12253,
+    "alternative_inc187.0_exam30.0_det0.7": 0.0873,
+    "alternative_inc187.0_exam30.0_det0.9": 0.06346,
+    "alternative_inc187.0_exam50.0_det0.5": 0.37296,
+    "alternative_inc187.0_exam50.0_det0.7": 0.23611,
+    "alternative_inc187.0_exam50.0_det0.9": 0.16065,
+    "alternative_inc187.0_exam70.0_det0.5": 0.39308,
+    "alternative_inc187.0_exam70.0_det0.7": 0.2537,
+    "alternative_inc187.0_exam70.0_det0.9": 0.17242,
+    "alternative_inc300.0_exam20.0_det0.5": 0.00992,
+    "alternative_inc300.0_exam20.0_det0.7": 0.00856,
+    "alternative_inc300.0_exam20.0_det0.9": 0.00728,
+    "alternative_inc300.0_exam30.0_det0.5": 0.07253,
+    "alternative_inc300.0_exam30.0_det0.7": 0.0472,
+    "alternative_inc300.0_exam30.0_det0.9": 0.03343,
+    "alternative_inc300.0_exam50.0_det0.5": 0.19367,
+    "alternative_inc300.0_exam50.0_det0.7": 0.11252,
+    "alternative_inc300.0_exam50.0_det0.9": 0.07563,
+    "alternative_inc300.0_exam70.0_det0.5": 0.20653,
+    "alternative_inc300.0_exam70.0_det0.7": 0.12229,
+    "alternative_inc300.0_exam70.0_det0.9": 0.08329
    }
   }
  },
  "policy": {
   "district": {
    "published_m30": {
-    "p_any_award_d10": 0.2215,
-    "p_no_award_d30": 0.4595,
-    "p_correct_tier_d30": 0.3047
+    "p_any_award_d10": 0.22178,
+    "p_no_award_d30": 0.45831,
+    "p_correct_tier_d30": 0.30254
    },
    "lower_bound_m30": {
-    "p_any_award_d10": 0.0201,
-    "p_no_award_d30": 0.8737,
-    "p_correct_tier_d30": 0.107
+    "p_any_award_d10": 0.0178,
+    "p_no_award_d30": 0.8696,
+    "p_correct_tier_d30": 0.11029
    },
    "published_m200_cv10": {
-    "p_any_award_d10": 0.2248,
-    "p_no_award_d30": 0.4524,
-    "p_correct_tier_d30": 0.3229
+    "p_any_award_d10": 0.21741,
+    "p_no_award_d30": 0.45161,
+    "p_correct_tier_d30": 0.32166
    }
   },
   "panchayat": {
-   "handbook_published_inc187.0": 0.0037,
-   "handbook_pooled_3y_inc187.0": 0.0045,
-   "handbook_process_only_inc187.0": 0.0055,
-   "handbook_published_inc44.0": 0.0038,
-   "handbook_pooled_3y_inc44.0": 0.0053,
-   "handbook_process_only_inc44.0": 0.0055,
-   "alternative_published_inc187.0": 0.0951,
-   "alternative_pooled_3y_inc187.0": 0.0593,
-   "alternative_process_only_inc187.0": 0.2649,
-   "alternative_published_inc44.0": 0.2223,
-   "alternative_pooled_3y_inc44.0": 0.2287,
-   "alternative_process_only_inc44.0": 0.2653
+   "handbook_published_inc187.0": 0.00415,
+   "handbook_pooled_3y_inc187.0": 0.00393,
+   "handbook_process_only_inc187.0": 0.00533,
+   "handbook_published_inc44.0": 0.00515,
+   "handbook_pooled_3y_inc44.0": 0.00477,
+   "handbook_process_only_inc44.0": 0.00566,
+   "alternative_published_inc187.0": 0.09539,
+   "alternative_pooled_3y_inc187.0": 0.06311,
+   "alternative_process_only_inc187.0": 0.25807,
+   "alternative_published_inc44.0": 0.22134,
+   "alternative_pooled_3y_inc44.0": 0.23398,
+   "alternative_process_only_inc44.0": 0.25831
   }
  },
  "meta": {
   "seed": 20261128,
-  "n_rep": 10000,
+  "n_rep": 100000,
   "main_scenario": {
    "m": 30,
    "deff": 2.0,
