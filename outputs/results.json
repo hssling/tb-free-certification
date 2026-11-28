@@ -3028,7 +3028,19 @@
    "alternative_process_only_inc187.0": 0.25807,
    "alternative_published_inc44.0": 0.22134,
    "alternative_pooled_3y_inc44.0": 0.23398,
-   "alternative_process_only_inc44.0": 0.25831
+   "alternative_process_only_inc44.0": 0.25831,
+   "handbook_published_inc187.0_exam50": 0.17416,
+   "handbook_pooled_3y_inc187.0_exam50": 0.19892,
+   "handbook_process_only_inc187.0_exam50": 0.26315,
+   "handbook_published_inc44.0_exam50": 0.24871,
+   "handbook_pooled_3y_inc44.0_exam50": 0.25901,
+   "handbook_process_only_inc44.0_exam50": 0.26195,
+   "alternative_published_inc187.0_exam50": 0.25278,
+   "alternative_pooled_3y_inc187.0_exam50": 0.15524,
+   "alternative_process_only_inc187.0_exam50": 0.93932,
+   "alternative_published_inc44.0_exam50": 0.75436,
+   "alternative_pooled_3y_inc44.0_exam50": 0.82291,
+   "alternative_process_only_inc44.0_exam50": 0.94187
   }
  },
  "meta": {

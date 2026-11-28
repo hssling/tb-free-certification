@@ -104,12 +104,14 @@ def build() -> dict:
     pol["district"]["lower_bound_m30"] = district_policy_metrics("lower_bound", m=30, rng=rng, **kw)
     m_cv = cv_target_cases(deff=MAIN["deff"], cv=0.10)
     pol["district"][f"published_m{m_cv}_cv10"] = district_policy_metrics("published", m=m_cv, rng=rng, **kw)
-    for v in VERSIONS:
-        for inc in (187.0, 44.0):
-            for label, extra in (("published", {}), ("pooled_3y", {"years": 3}),
-                                 ("process_only", {"process_only": True})):
-                pol["panchayat"][f"{v}_{label}_inc{inc}"] = p_certified(
-                    inc, exam_rate=30.0, detect=0.7, version=v, villages=main_vm, n_rep=N_REP, rng=rng, **extra)
+    for exam in (30.0, 50.0):
+        for v in VERSIONS:
+            for inc in (187.0, 44.0):
+                for label, extra in (("published", {}), ("pooled_3y", {"years": 3}),
+                                     ("process_only", {"process_only": True})):
+                    key = f"{v}_{label}_inc{inc}" + ("" if exam == 30.0 else f"_exam{exam:.0f}")
+                    pol["panchayat"][key] = p_certified(inc, exam_rate=exam, detect=0.7, version=v,
+                                                        villages=main_vm, n_rep=N_REP, rng=rng, **extra)
 
     pd, pp = pol["district"]["published_m30"], pol["panchayat"]
     primary = {

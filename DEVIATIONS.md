@@ -29,3 +29,6 @@
 7. 28 Nov 2026 - Replicates raised from 10,000 to 100,000 per cell (the plan's minimum is 10,000) so that
    numbers quoted from different sections agree to rounding; primary outcomes P2 and P3 now take the
    published-rule values from the same draws as the alternative rules (common random numbers).
+8. 28 Nov 2026 - Alternative panchayat rules also run at 50 examined per 1000 (plan: 30 only), because 30 is below
+   the handbook's own examination threshold and makes every handbook rule near zero; the exam-30 values (P3) are
+   unchanged in definition.
