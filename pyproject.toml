@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tbfree"
+version = "0.1.0"
+description = "Reliability of India's subnational TB-free certification rules (registered analysis plan)"
+requires-python = ">=3.14"
+license = "MIT"
+dependencies = ["numpy==2.3.5", "scipy==1.16.3"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.0"]
+figures = ["matplotlib==3.10.7"]

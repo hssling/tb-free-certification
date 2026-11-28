@@ -1,0 +1,8 @@
+data_raw/*.pdf
+data_raw/*.xml
+data_raw/*.txt
+!data_raw/SHA256SUMS.txt
+!data_raw/SOURCES.txt
+__pycache__/
+.pytest_cache/
+.superpowers/
