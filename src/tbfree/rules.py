@@ -35,6 +35,23 @@ def district_award(baseline: float, estimates: Sequence[float | None], *,
     return "none"
 
 
+def district_award_vec(baseline: np.ndarray, est: np.ndarray, *, eighty_is_tb_free: bool = True,
+                       absolute_cut: float = 44.0) -> np.ndarray:
+    """Vectorised district_award: baseline (n,), est (n, 3) with NaN for missing; returns indices into AWARDS."""
+    b = np.asarray(baseline, float)
+    e = np.asarray(est, float)
+    valid = ~np.isnan(e)
+    k = valid.sum(axis=1)
+    over = np.where(valid, e > 1.10 * b[:, None] + _EPS, False).any(axis=1)
+    below = np.where(valid, e < absolute_cut, True).all(axis=1)
+    dec = np.where(valid, (b[:, None] - e) / b[:, None], -np.inf)
+    supported = -np.sort(-dec, axis=1)[:, 1]
+    tier = sum((supported >= cut - _EPS).astype(int) for cut, _ in TIERS)
+    if not eighty_is_tb_free:
+        tier = np.minimum(tier, 3)
+    return np.where((k < 2) | over, 0, np.where(below, 4, tier))
+
+
 def panchayat_certified(pops: np.ndarray, exams: np.ndarray, notifs: np.ndarray, *,
                         exam_min: float, notif_max: float, village_share: float = 0.8) -> bool:
     """A village passes when examinations per 1000 >= exam_min and notifications per 1000 <= notif_max;
