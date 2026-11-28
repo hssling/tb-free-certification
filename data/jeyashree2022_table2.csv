@@ -1,0 +1,74 @@
+state,district,inc_indirect,inc_direct,inc_drug,baseline,dec_indirect_pub,dec_direct_pub,dec_drug_pub
+Andhra Pradesh,Srikakulam,121,151,139,177,32,15,21
+Andhra Pradesh,Vizianagaram,167,229,113,227,26,-1,50
+Arunachal Pradesh,East Kameng,299,175,82,360,17,51,77
+Arunachal Pradesh,East Siang,139,201,52,342,59,41,85
+Arunachal Pradesh,Tirap,328,278,54,245,-34,-13,78
+Arunachal Pradesh,West Siang,252,184,26,141,-79,-30,82
+"Dadra Nagar Haveli, Daman, Diu",Dadra Nagar Haveli,137,75,99,171,20,56,42
+"Dadra Nagar Haveli, Daman, Diu",Daman,118,147,78,222,47,34,65
+"Dadra Nagar Haveli, Daman, Diu",Diu,19,48,19,102,81,53,81
+Gujarat,Botad,112,69,76,154,27,55,51
+Gujarat,Devbhumi Dwarka,58,40,64,128,55,69,50
+Gujarat,Mehsana,191,181,233,347,45,48,33
+Gujarat,Porbandar,86,144,150,213,60,32,30
+Gujarat,Rajkot,100,127,91,242,59,48,62
+Gujarat,The Dangs,107,166,74,157,32,-6,53
+Himachal Pradesh,Hamirpur,153,111,140,237,35,53,41
+Himachal Pradesh,Kangra,119,152,129,220,46,31,41
+Himachal Pradesh,Kinnaur,159,198,243,263,40,25,8
+Himachal Pradesh,Lahul–Spiti,102,62,174,219,53,72,21
+Himachal Pradesh,Una,101,147,140,237,57,38,41
+Jammu,Kathua,101,294,114,224,55,-31,49
+Jammu,Udhampur,93,136,102,157,41,13,35
+Jharkhand,Dumka,788,579,264,321,-145,-80,18
+Jharkhand,Palamu,186,439,135,197,6,-123,31
+Jharkhand,Pashchimi Singhbhum,213,1029,65,262,19,-293,75
+Jharkhand,Saraikela-Kharsawan,163,545,181,228,29,-139,21
+Kashmir,Budgam,20,37,30,104,81,64,71
+Kerala,Ernakulam,67,69,82,120,44,43,32
+Kerala,Kasargod,47,29,48,112,58,74,57
+Kerala,Kollam,64,107,50,147,56,27,66
+Kerala,Malappuram,47,37,49,99,53,63,51
+Lakshadweep,Lakshadweep,27,28,27,36,25,22,25
+Madhya Pradesh,Alirazpur,132,184,66,109,-21,-69,39
+Madhya Pradesh,Betul,169,98,94,177,5,45,47
+Madhya Pradesh,Harda,104,359,64,357,71,-1,82
+Madhya Pradesh,Narsinghpur,165,291,190,219,25,-33,13
+Madhya Pradesh,Sehore,150,414,170,182,18,-127,7
+Madhya Pradesh,Umaria,248,586,134,175,-42,-235,23
+Maharashtra,Kolhapur,43,61,45,158,73,61,72
+Maharashtra,Nashik,43,60,40,112,62,46,64
+Maharashtra,Ratnagiri,75,128,119,203,63,37,41
+Maharashtra,Satara,67,49,85,179,63,73,53
+Maharashtra,Sindhudurg,79,80,86,143,45,44,40
+Maharashtra,Bhiwandi Nizampur,694,310,296,346,-101,10,14
+Mumbai,Centenary,400,572,651,686,42,17,5
+Mumbai,Ghatkopar,269,512,273,583,54,12,53
+Mumbai,Grant Road,314,55,130,351,11,84,63
+Mumbai,Parel,324,149,224,671,52,78,67
+Mumbai,Prabhadevi,336,158,99,338,1,53,71
+Meghalaya,East Khasi Hills,408,491,188,344,-19,-43,45
+Meghalaya,Jaintia,341,1457,188,292,-17,-399,36
+Meghalaya,West Khasi Hills,231,267,102,166,-39,-61,39
+Mizoram,Mamit,95,112,62,101,6,-11,39
+Nagaland,Kiphire,208,308,,150,-39,-105,
+Odisha,Dhenkanal,122,136,75,121,-1,-12,38
+Odisha,Sonapur,94,286,54,87,-8,-229,38
+Puducherry,Puducherry,115,49,86,185,38,74,54
+Punjab,Fatehgarh Sahib,69,35,97,152,55,77,36
+Punjab,Kapurthala,50,101,97,169,70,40,43
+Punjab,Nawanshahr,98,87,50,252,61,65,80
+Rajasthan,Bhilwara,198,456,140,366,46,-25,62
+Rajasthan,Rajsamand,184,287,95,266,31,-8,64
+Tamil Nadu,Thiruvannamalai,64,66,70,135,53,51,48
+Telangana,Bhadradri Kothagudem,285,281,172,425,33,34,60
+Telangana,Khammam,227,160,232,251,10,36,8
+Telangana,Nizamabad,146,77,162,269,46,71,40
+Telangana,Kamareddy,144,139,167,136,-6,-2,-23
+Tripura,Dhalai,48,286,64,122,61,-134,48
+Tripura,North Tripura,67,411,68,156,57,-163,56
+Tripura,South Tripura,38,217,48,113,66,-92,58
+Tripura,West Tripura,76,145,83,238,68,39,65
+West Bengal,Nadia,90,200,60,173,48,-16,65
+West Bengal,Purba Medinipur,36,19,38,145,75,87,74
