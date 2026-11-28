@@ -6,3 +6,4 @@ data_raw/*.txt
 __pycache__/
 .pytest_cache/
 .superpowers/
+manuscript/
