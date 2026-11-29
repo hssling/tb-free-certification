@@ -5,5 +5,11 @@ data_raw/*.txt
 !data_raw/SOURCES.txt
 __pycache__/
 .pytest_cache/
-.superpowers/
+.*/
+!.gitattributes
+!.gitignore
 manuscript/
+manuscript_bwho/
+DESIGN.md
+PLAN.md
+SUBMISSION_STEPS.md

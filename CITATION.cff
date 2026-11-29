@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this analysis, its data or its analysis plan, please cite it as below."
+title: "Reliability of India's subnational TB-free certification rules: code, extracted data, simulation outputs and analysis plan"
+abstract: >-
+  Code, an extracted data table, outputs and an analysis plan fingerprinted before analysis,
+  for a study of the district award rule and the Gram Panchayat (TB Mukt Panchayat) rule
+  used to certify progress towards TB-free status in India. The code re-applies the
+  published district rule to the published 2020 verification estimates, measures agreement
+  between the three incidence methods, estimates method error, and simulates award
+  misclassification and panchayat certification under measurement error, with alternative
+  rules. Tests include a mutation check of the rule thresholds.
+type: software
+version: "1.0.0"
+date-released: "2026-11-29"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: >-
+      Shridevi Institute of Medical Sciences and Research Hospital, Tumkur,
+      Karnataka, India
+license: MIT
+repository-code: "https://github.com/hssling/tb-free-certification"
+keywords:
+  - tuberculosis
+  - India
+  - certification
+  - measurement error
+  - simulation
+  - TB Mukt Panchayat
+  - pre-specified analysis plan

@@ -1,0 +1,20 @@
+Derived data licence
+
+The derived data in this repository, namely
+
+  - data/jeyashree2022_table2.csv and data/jeyashree2022_reported.json (district-level
+    2020 incidence estimates transcribed from a published table, with award counts), and
+  - outputs/ and figures/ (the results of the analyses),
+
+are licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+licence (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/
+
+The non-commercial term follows the licence of the source of the district table:
+Jeyashree K, et al. Estimation of tuberculosis incidence at subnational level using three
+methods to monitor progress towards ending TB in India, 2015-2020. BMJ Open
+2022;12:e060197 (CC BY-NC 4.0). Cite that article when using the table.
+
+Other inputs (India TB Report 2023, TB Mukt Panchayat Handbook, Press Information Bureau
+documents, Census 2011 and Local Government Directory totals) are Government of India
+publications. They are not redistributed here; data_raw/ holds only their SHA-256 digests
+and source URLs.
