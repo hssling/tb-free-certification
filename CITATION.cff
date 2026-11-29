@@ -11,6 +11,7 @@ abstract: >-
   rules. Tests include a mutation check of the rule thresholds.
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.24649032"
 date-released: "2026-11-29"
 authors:
   - family-names: "Siddalingaiah"
@@ -20,6 +21,10 @@ authors:
       Shridevi Institute of Medical Sciences and Research Hospital, Tumkur,
       Karnataka, India
 license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24649032"
+    description: "Archived release v1.0.0"
 repository-code: "https://github.com/hssling/tb-free-certification"
 keywords:
   - tuberculosis

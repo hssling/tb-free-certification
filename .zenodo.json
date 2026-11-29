@@ -3,10 +3,30 @@
   "upload_type": "software",
   "description": "Code, an extracted data table, outputs and an analysis plan fingerprinted before analysis, for a study of the district award rule and the Gram Panchayat (TB Mukt Panchayat) rule used to certify progress towards TB-free status in India. The code re-applies the published district rule to the published 2020 verification estimates, measures agreement between the three incidence methods, estimates method error, and simulates award misclassification and panchayat certification under measurement error, with alternative rules. Code: MIT licence. Derived data: CC BY-NC 4.0 (see LICENSE-DATA).",
   "creators": [
-    {"name": "Siddalingaiah, H S", "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India", "orcid": "0000-0002-4771-8285"}
+    {
+      "name": "Siddalingaiah, H S",
+      "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+      "orcid": "0000-0002-4771-8285"
+    }
   ],
   "license": "MIT",
-  "keywords": ["tuberculosis", "India", "certification", "measurement error", "simulation", "TB Mukt Panchayat"],
+  "keywords": [
+    "tuberculosis",
+    "India",
+    "certification",
+    "measurement error",
+    "simulation",
+    "TB Mukt Panchayat"
+  ],
   "version": "1.0.0",
-  "access_right": "open"
+  "access_right": "open",
+  "publication_date": "2026-11-29",
+  "related_identifiers": [
+    {
+      "relation": "isIdenticalTo",
+      "identifier": "https://github.com/hssling/tb-free-certification/tree/v1.0.0",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
 }
