@@ -13,6 +13,8 @@ TB Mukt Panchayat rule give a different award from the one the true change in TB
 - `src/tbfree/` - award rules (`rules.py`), empirical analysis of the 2020 round (`empirical.py`), district and
   panchayat simulations (`sim_district.py`, `sim_panchayat.py`) and alternative rules (`policy.py`).
 - `src/run_all.py` - writes every reported number to `outputs/results.json` (byte-identical on rerun; fixed seed).
+- `src/run_uncertainty.py` - post hoc (DEVIATIONS.md entry 9): bootstrap and Wilson 95% intervals for the
+  empirical estimates and the Monte Carlo error of the simulations, in `outputs/uncertainty.json`.
 - `src/figures.py` - Figures 1-3 from the results.
 - `tests/` - unit tests; `tools/mutation_check.py` alters each rule threshold and confirms a test fails.
 - `data_raw/` - SHA-256 digests and URLs of the source documents (the documents are not redistributed).
@@ -23,6 +25,7 @@ TB Mukt Panchayat rule give a different award from the one the true change in TB
 python -I -m pip install numpy==2.3.5 scipy==1.16.3 pytest==9.0.0 matplotlib==3.10.7
 python -I -m pytest -q
 python -I src/run_all.py
+python -I src/run_uncertainty.py
 python -I src/figures.py
 python -I tools/mutation_check.py
 ```

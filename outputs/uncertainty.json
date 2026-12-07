@@ -1,0 +1,96 @@
+{
+ "label": "post hoc (DEVIATIONS.md entry 9)",
+ "bootstrap": {
+  "n_boot": 2000,
+  "seed": 20261207,
+  "unit": "district",
+  "estimates": {
+   "spearman.indirect_vs_direct": {
+    "point": 0.476737,
+    "lo": 0.254992,
+    "hi": 0.651026
+   },
+   "kappa.indirect_vs_direct": {
+    "point": 0.441374,
+    "lo": 0.214737,
+    "hi": 0.619505
+   },
+   "spearman.indirect_vs_drug": {
+    "point": 0.421658,
+    "lo": 0.186038,
+    "hi": 0.620921
+   },
+   "kappa.indirect_vs_drug": {
+    "point": 0.457157,
+    "lo": 0.226277,
+    "hi": 0.639051
+   },
+   "spearman.direct_vs_drug": {
+    "point": 0.289814,
+    "lo": 0.066827,
+    "hi": 0.490849
+   },
+   "kappa.direct_vs_drug": {
+    "point": 0.310638,
+    "lo": 0.115454,
+    "hi": 0.482392
+   },
+   "sigma.indirect": {
+    "point": 0.166008,
+    "lo": 0.0,
+    "hi": 0.452081
+   },
+   "sigma.direct": {
+    "point": 0.662582,
+    "lo": 0.440296,
+    "hi": 0.872707
+   },
+   "sigma.drug": {
+    "point": 0.464597,
+    "lo": 0.177582,
+    "hi": 0.658119
+   },
+   "share_tiers_differ": {
+    "point": 0.888889,
+    "lo": 0.816901,
+    "hi": 0.958333
+   },
+   "changed_any_drop": {
+    "point": 0.534247,
+    "lo": 0.424658,
+    "hi": 0.643836
+   }
+  }
+ },
+ "wilson": {
+  "changed_any_drop": {
+   "x": 39,
+   "n": 73,
+   "ci": [
+    0.420989,
+    0.64408
+   ]
+  },
+  "awarded_changed_any_drop": {
+   "x": 32,
+   "n": 46,
+   "ci": [
+    0.551944,
+    0.809202
+   ]
+  },
+  "share_tiers_differ": {
+   "x": 64,
+   "n": 72,
+   "ci": [
+    0.795771,
+    0.942612
+   ]
+  }
+ },
+ "monte_carlo": {
+  "n_rep": 100000,
+  "max_se": 0.001581,
+  "note": "largest possible standard error of a simulated probability (p = 0.5)"
+ }
+}

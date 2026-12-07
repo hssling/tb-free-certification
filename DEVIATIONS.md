@@ -32,3 +32,10 @@
 8. 28 Nov 2026 - Alternative panchayat rules also run at 50 examined per 1000 (plan: 30 only), because 30 is below
    the handbook's own examination threshold and makes every handbook rule near zero; the exam-30 values (P3) are
    unchanged in definition.
+9. 7 Dec 2026 - POST HOC, added after the frozen analysis was complete, so that every reported empirical
+   estimate carries an interval (src/tbfree/uncertainty.py, src/run_uncertainty.py; outputs/uncertainty.json;
+   outputs/results.json unchanged). Percentile bootstrap over districts (2,000 resamples, seed 20261207) for
+   Spearman's rho and weighted kappa between methods, each method's error SD and the shares of districts whose
+   single-method tiers differ or whose award changes when one method is dropped; Wilson score intervals for
+   shares quoted as counts; the Monte Carlo standard error of simulated probabilities (at most 0.0016 with
+   100,000 replicates). No estimate changed.
