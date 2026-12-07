@@ -37,5 +37,5 @@ Code: MIT (`LICENSE`). Derived data and outputs: CC BY-NC 4.0 (`LICENSE-DATA`).
 ## Citation
 
 Siddalingaiah H S. Reliability of India's subnational TB-free certification rules: code, extracted data,
-simulation outputs and analysis plan. Version 1.0.0. Zenodo; 2026. doi:10.5281/zenodo.24649032
-(https://doi.org/10.5281/zenodo.24649032). See also `CITATION.cff`.
+simulation outputs and analysis plan. Version 1.1.0. Zenodo; 2026. doi:10.5281/zenodo.24926969
+(https://doi.org/10.5281/zenodo.24926969). Version 1.0.0: doi:10.5281/zenodo.24649032. See also `CITATION.cff`.

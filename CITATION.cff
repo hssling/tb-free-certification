@@ -6,13 +6,14 @@ abstract: >-
   for a study of the district award rule and the Gram Panchayat (TB Mukt Panchayat) rule
   used to certify progress towards TB-free status in India. The code re-applies the
   published district rule to the published 2020 verification estimates, measures agreement
-  between the three incidence methods, estimates method error, and simulates award
+  between the three incidence methods, estimates method error with bootstrap and Wilson
+  confidence intervals, and simulates award
   misclassification and panchayat certification under measurement error, with alternative
   rules. Tests include a mutation check of the rule thresholds.
 type: software
-version: "1.0.0"
-doi: "10.5281/zenodo.24649032"
-date-released: "2026-11-29"
+version: "1.1.0"
+doi: "10.5281/zenodo.24926969"
+date-released: "2026-12-07"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
@@ -22,6 +23,9 @@ authors:
       Karnataka, India
 license: MIT
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24926969"
+    description: "Archived release v1.1.0 (adds confidence intervals for the empirical estimates)"
   - type: doi
     value: "10.5281/zenodo.24649032"
     description: "Archived release v1.0.0"
